@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Score Stepper · Rally Panel UI</title>
+  <link rel="stylesheet" href="./score-stepper.css">
+</head>
+<body class="score-stepper-page">
+<main class="score-stepper-gym">
+  <header class="score-stepper-mast"><span>RALLY PANEL / COURT CONTROLS</span><span>SET 005</span></header>
+  <div class="score-stepper-intro">
+    <header><p class="score-stepper-kicker">THE SCOREKEEPER’S DESK</p><h1>Score <em>Stepper.</em></h1><p>Add or remove a point. Enter a precise whole score to commit it directly, and preview the form value.</p></header>
+    <figure class="score-stepper-plate"><img src="./gym-scoreboard.webp" alt="" decoding="async"><figcaption>FIG. 05 / SCORE DESK</figcaption></figure>
+  </div>
+  <form id="score-form">
+    <rally-score-stepper name="points" min="0" max="21" value="8"></rally-score-stepper>
+    <div class="score-stepper-formbar"><button type="submit">Preview score</button><button type="reset">Reset form</button></div>
+    <output class="score-stepper-formoutput" aria-live="polite"><strong>FORM VALUE</strong> <span>No preview yet.</span></output>
+  </form>
+</main>
+<script type="module">
+  import "./score-stepper.js";
+  const form=document.querySelector("#score-form");
+  const output=form.querySelector(".score-stepper-formoutput span");
+  form.addEventListener("submit",event=>{
+    event.preventDefault();
+    output.textContent=new FormData(form).get("points");
+  });
+  form.addEventListener("reset",()=>{output.textContent="No preview yet.";});
+</script>
+</body>
+</html>
