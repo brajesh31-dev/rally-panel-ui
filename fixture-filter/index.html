@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fixture Filter · Rally Panel</title>
+<link rel="stylesheet" href="./fixture-filter.css"><script type="module" src="./fixture-filter.js"></script></head>
+<body class="fixture-demo"><main class="fixture-page">
+<div class="fixture-mast"><span>RALLY PANEL / 08</span><span>FIXTURE DESK • SORT AND FILTER</span></div>
+<header><p>CLUB SHOWCASE / MATCH INDEX</p><h1>Find the <i>fixture.</i></h1><p>Find a match by sport, team, or court. These are sample fixtures, not a live schedule.</p></header>
+<rally-fixture-filter>
+<form class="fixture-controls" aria-label="Fixture filters">
+ <label for="fixture-sport">Sport<select id="fixture-sport" name="sport" data-sport><option value="all">All sports</option><option value="tennis">Tennis</option><option value="volleyball">Volleyball</option><option value="futsal">Futsal</option></select></label>
+ <label for="fixture-query">Team or court<input id="fixture-query" type="search" name="query" data-query placeholder="Try harbor or court 2"></label>
+ <label for="fixture-order">Order<select id="fixture-order" name="order" data-order><option value="early">Earliest first</option><option value="late">Latest first</option><option value="name">Home team A–Z</option></select></label>
+ <button type="reset">Reset filters</button>
+</form>
+<p data-count role="status">6 of 6 fixtures.</p>
+<p data-empty hidden>No fixtures match these filters.</p>
+<img class="fixture-preload" src="./fixture-triptych.webp" width="1536" height="1024" alt="" aria-hidden="true" fetchpriority="high">
+<ol class="fixture-cards" aria-label="Matching fixtures">
+ <li data-fixture="harbor-tennis" data-sport="tennis" data-home="Harbor Juniors"><article>
+   <div class="fixture-art" aria-hidden="true"></div><div class="fixture-meta"><p><span>Tennis</span><time datetime="2027-04-05T09:00">5 Apr · 09:00</time></p><h2>Harbor Juniors <small>vs</small> Baseline Club</h2><p>Court 2 · Singles showcase</p></div>
+ </article></li>
+ <li data-fixture="north-volley" data-sport="volleyball" data-home="North Pier"><article>
+   <div class="fixture-art" aria-hidden="true"></div><div class="fixture-meta"><p><span>Volleyball</span><time datetime="2027-04-05T11:30">5 Apr · 11:30</time></p><h2>North Pier <small>vs</small> Cedar Six</h2><p>Gym A · Club exhibition</p></div>
+ </article></li>
+ <li data-fixture="east-futsal" data-sport="futsal" data-home="East Hall"><article>
+   <div class="fixture-art" aria-hidden="true"></div><div class="fixture-meta"><p><span>Futsal</span><time datetime="2027-04-06T10:00">6 Apr · 10:00</time></p><h2>East Hall <small>vs</small> Harbor Five</h2><p>Court 2 · Mixed scrimmage</p></div>
+ </article></li>
+ <li data-fixture="cedar-tennis" data-sport="tennis" data-home="Cedar Courts"><article>
+   <div class="fixture-art" aria-hidden="true"></div><div class="fixture-meta"><p><span>Tennis</span><time datetime="2027-04-06T13:30">6 Apr · 13:30</time></p><h2>Cedar Courts <small>vs</small> North Line</h2><p>Court 1 · Doubles showcase</p></div>
+ </article></li>
+ <li data-fixture="arc-volley" data-sport="volleyball" data-home="Arc House"><article>
+   <div class="fixture-art" aria-hidden="true"></div><div class="fixture-meta"><p><span>Volleyball</span><time datetime="2027-04-06T15:00">6 Apr · 15:00</time></p><h2>Arc House <small>vs</small> Harbor Juniors</h2><p>Gym B · Club exhibition</p></div>
+ </article></li>
+ <li data-fixture="west-futsal" data-sport="futsal" data-home="West Field"><article>
+   <div class="fixture-art" aria-hidden="true"></div><div class="fixture-meta"><p><span>Futsal</span><time datetime="2027-04-07T09:30">7 Apr · 09:30</time></p><h2>West Field <small>vs</small> Cedar Five</h2><p>Court 3 · Club friendly</p></div>
+ </article></li>
+</ol>
+</rally-fixture-filter>
+</main></body></html>
