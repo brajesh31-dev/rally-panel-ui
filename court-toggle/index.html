@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>Court Toggle | Rally Panel</title><link rel="stylesheet" href="court-toggle.css"><script type="module" src="court-toggle.js"></script></head>
+<body class="court-demo"><main class="court-page">
+<header class="court-mast"><span>RALLY PANEL / CENTER COURT</span><span>01 · NOTIFICATION CONTROL</span></header>
+<div class="court-title"><div><p>CENTER COURT / SIGNAL CONTROL</p><h1>Call the <em>rally.</em></h1></div><p>Switch the match signal on or off. The next touch sends the ball back along the same path.</p></div>
+<form class="court-form">
+<rally-court-toggle>
+<div class="court-stage">
+<img class="court-art" src="center-court.webp" alt="Two athletes square up across a volleyball court below a scoreboard" width="1600" height="840">
+<svg class="court-motion" aria-hidden="true" viewBox="0 0 800 420">
+<path data-court-streak d="M203 278Q400 8 597 282" fill="none" stroke="#3d62dd" stroke-width="2.3" stroke-dasharray="4 8" opacity=".55"/>
+<g data-court-board opacity="0"><rect x="628" y="36" width="122" height="46" rx="3" fill="#fd6b54" opacity=".30"/><rect x="633" y="41" width="112" height="36" rx="2" fill="#f56f5b"/><text x="689" y="64" text-anchor="middle" fill="#15203a" font-size="17" font-weight="900" font-family="system-ui, sans-serif">LIVE SIGNAL</text></g>
+<g data-court-ball transform="translate(203 278)"><circle r="13" fill="#fff" stroke="#162247" stroke-width="2.6"/><path d="M-10.6 7Q2 4 7-10 M-8.5-9.1Q-3.4.5 11 6 M-12 -2Q-.5-4 5-10" fill="none" stroke="#345cdf" stroke-width="1.7"/></g>
+</svg>
+<div class="court-scene-label"><span>COURT 01</span><b data-court-scene-state>STANDBY</b></div>
+</div>
+<div class="court-control"><div><span class="court-index">SIGNAL / MATCH DESK</span><p data-court-state role="status">Notifications off.</p></div>
+<label class="court-switch">
+<span>Live notifications</span><input type="checkbox" name="liveNotifications" value="on" data-court-input aria-describedby="court-note"><span class="court-track" aria-hidden="true"><span></span></span>
+</label></div>
+</rally-court-toggle>
+<div class="court-footer"><p id="court-note">Local preview only; no notifications are sent.</p><button type="reset">Reset signal</button></div>
+</form></main></body></html>
