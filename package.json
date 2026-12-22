@@ -21,7 +21,12 @@
     "warmup-range",
     "fastbreak-nav",
     "score-stepper",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "roster-lineup",
+    "kit-contrast",
+    "fixture-filter",
+    "sideline-notice",
+    "practice-slot"
   ],
   "scripts": {
     "test": "node tools/verify-catalog.cjs"
