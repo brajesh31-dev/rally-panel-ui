@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Serve Select • Rally Panel UI</title>
+<link rel="stylesheet" href="./serve-select.css">
+<script type="module" src="./serve-select.js"></script>
+</head><body class="rs-demo">
+<main class="rs-page">
+ <header class="rs-mast"><span>RALLY PANEL UI</span><span>DRILL FORM / 02</span></header>
+ <div class="rs-head">
+  <div><p>COURT LAYOUT / SERVING PRACTICE</p><h1>Serve <em>Select.</em></h1><span>Pick the position for the next drill.</span></div>
+  <figure><img src="./serve-court.webp" width="1080" height="450" alt="An overhead sports-manga court sketch with chalk lines and a vivid orange tennis ball."></figure>
+ </div>
+ <section class="rs-panel" data-serve-select aria-label="Serving drill setup">
+  <form>
+   <fieldset>
+    <legend>Serving position</legend>
+    <label class="rs-option"><input type="radio" name="serve-mode" value="ad" checked><span><strong>Ad side</strong><small>Left baseline</small></span></label>
+    <label class="rs-option"><input type="radio" name="serve-mode" value="deuce"><span><strong>Deuce side</strong><small>Right baseline</small></span></label>
+    <label class="rs-option"><input type="radio" name="serve-mode" value="machine" disabled><span><strong>Ball-machine lane</strong><small>Closed for maintenance</small></span></label>
+   </fieldset>
+   <button type="reset">Reset position</button>
+  </form>
+  <div class="rs-result">
+   <div class="rs-court" data-court data-serve="ad" aria-hidden="true">
+    <div class="rs-inner"></div><span class="rs-net">NET</span><span class="rs-ad">AD</span><span class="rs-deuce">DEUCE</span>
+    <span class="rs-marker" data-marker>SERVER</span>
+   </div>
+   <p role="status" data-status>Ad side selected. The server is on the left baseline.</p>
+  </div>
+ </section>
+ <footer>TRAINING DEMO / NO COURT IS RESERVED OR BOOKED</footer>
+</main>
+</body></html>
