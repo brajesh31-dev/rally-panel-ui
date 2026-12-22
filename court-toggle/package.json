@@ -1,0 +1,13 @@
+{
+  "name":"@brajesh31-dev/rally-court-toggle",
+  "version":"0.1.0",
+  "description":"Native sports-manga notification toggle with a reversible volleyball path",
+  "type":"module",
+  "license":"MIT",
+  "author":"Brajesh Kumar",
+  "repository":{"type":"git","url":"git+https://github.com/brajesh31-dev/rally-panel-ui.git","directory":"court-toggle"},
+  "files":["index.html","court-toggle.js","court-toggle.css","center-court.webp","README.md","LICENSE","NOTICE.md","verify.cjs"],
+  "exports":{".":"./court-toggle.js","./style.css":"./court-toggle.css","./demo":"./index.html"},
+  "scripts":{"test":"node verify.cjs"},
+  "publishConfig":{"access":"public"}
+}
