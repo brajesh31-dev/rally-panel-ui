@@ -1,6 +1,6 @@
 # Rally Panel UI
 
-**Version 0.1.0 — first five controls.** An original sports-manga component collection, built around useful interaction rather than decorative repetition.
+**Version 0.1.0 — first ten controls.** An original sports-manga component collection, built around useful interaction rather than decorative repetition.
 
 ## Design direction
 
@@ -13,7 +13,7 @@ Ink-black court lines, cool white, electric cobalt and a restrained coral-orange
 3. Verify keyboard, touch, responsive layout and reduced motion.
 4. Document the motion and component APIs; deploy the gallery through GitHub Actions.
 
-**Status:** Five controls have original artwork and local browser verification. The gallery is prepared for GitHub Actions deployment; verify the hosted workflow and live gallery before declaring release. No npm registry publication is implied.
+**Status:** Ten controls have original artwork and local browser verification. The gallery is prepared for GitHub Actions deployment; verify the hosted workflow and live gallery before declaring release. No npm registry publication is implied.
 
 MIT covers the original source code. Dedicated generated asset provenance is documented in each component NOTICE.
 
@@ -27,6 +27,12 @@ MIT covers the original source code. Dedicated generated asset provenance is doc
 | Warmup Range | Two constrained range endpoints and real allowed practice interval; cancel/reset. | [Demo](./warmup-range/index.html) | `npm i @brajesh31-dev/rally-warmup-range` |
 | Fastbreak Nav | Responsive navigation with real hash destinations, focus and reversible menu. | [Demo](./fastbreak-nav/index.html) | `npm i @brajesh31-dev/rally-fastbreak-nav` |
 | Score Stepper | Bounded quantity input with reversible split-flap scoreboard. | [Demo](./score-stepper/index.html) | `npm i @brajesh31-dev/rally-score-stepper` |
+
+| Team Roster | Assign unique starters; swap occupied positions and apply, cancel or undo. | [Demo](./roster-lineup/index.html) | `npm i @brajesh31-dev/rally-roster-lineup` |
+| Kit Contrast | Check live jersey text contrast with accurate WCAG ratios, swap and reset. | [Demo](./kit-contrast/index.html) | `npm i @brajesh31-dev/rally-kit-contrast` |
+| Fixture Filter | Find real sample fixtures by sport and team; change actual sorting and reset. | [Demo](./fixture-filter/index.html) | `npm i @brajesh31-dev/rally-fixture-filter` |
+| Sideline Notice | Prioritize, dismiss and restore local notices in the correct order. | [Demo](./sideline-notice/index.html) | `npm i @brajesh31-dev/rally-sideline-notice` |
+| Practice Slot | Choose open practice times with capacity and unavailable states. | [Demo](./practice-slot/index.html) | `npm i @brajesh31-dev/rally-practice-slot` |
 
 ## Local installation
 
