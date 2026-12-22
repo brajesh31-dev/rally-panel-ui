@@ -1,0 +1,42 @@
+rally-fastbreak-nav{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:stretch;--fast-navy:#152644;--fast-blue:#204bc3;--fast-paper:#f5f8ff;--fast-orange:#ff8d47;background:var(--fast-navy);color:var(--fast-paper);border-bottom:4px solid var(--fast-blue)}
+.fast-header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 9px}
+.fast-brand{display:flex;align-items:center;gap:6px;white-space:nowrap;margin:0;font:900 16px/1.1 system-ui,sans-serif;letter-spacing:-.045em}
+.fast-brand i{height:16px;width:13px;flex:none;background:var(--fast-orange);clip-path:polygon(31% 0,100% 0,69% 100%,0 100%)}
+.fast-brand small{font:800 8px/1.15 ui-monospace,monospace;color:#b7caf0;letter-spacing:.06em}
+.fast-header [data-toggle]{display:none;align-items:center;gap:5px;min-height:44px;padding:6px 8px;border:1px solid #aac0f3;background:none;color:inherit;cursor:pointer;font:800 12px system-ui,sans-serif}
+.fast-header [data-toggle] svg{transition:transform .18s ease}
+rally-fastbreak-nav[data-open] [data-toggle] svg{transform:rotate(-35deg)}
+.fast-fold{position:relative}
+.fast-links{display:flex;justify-content:flex-end;align-items:stretch;min-width:0}
+.fast-links a{min-height:52px;display:flex;justify-content:space-between;align-items:center;gap:5px;padding:6px 9px;color:inherit;text-decoration:none;font:750 12px/1.15 system-ui,sans-serif;border-left:1px solid #495c86}
+.fast-links a span{color:#b5caf2;font:850 9px ui-monospace,monospace}
+.fast-links a:hover,.fast-links a[aria-current=location]{background:var(--fast-blue)}
+.fast-links a[aria-current=location] span{color:#ffab71}
+rally-fastbreak-nav :is(button,a):focus-visible{outline:2px solid #ffad72;outline-offset:-3px}
+.fast-demo,.fast-demo *{box-sizing:border-box}
+.fast-demo{margin:0;padding:clamp(7px,3vw,20px);background:#eef4ff;color:#1b2a45;font-family:system-ui,sans-serif}
+.fast-sheet{max-width:915px;margin:auto;box-shadow:5px 5px #1b2a45;border:2px solid #1b2a45;background:#f8faff}
+.fast-sheet section{padding:10px 12px 15px;border-bottom:1px solid #a8b9de;min-height:120px;scroll-margin-top:8px}
+.fast-sheet section:focus-visible{outline:3px solid #254cc7;outline-offset:-3px}
+.fast-sheet section p{font-size:13px;line-height:1.35;margin:5px 0 0}
+.fast-sheet section .fast-tag{font:850 10px ui-monospace,monospace;color:#2447ae;margin:0 0 4px}
+.fast-sheet h1,.fast-sheet h2{font-weight:950;line-height:.95;letter-spacing:-.065em;margin:5px 0 8px}
+.fast-sheet h1{font-size:clamp(42px,8.5vw,81px)}
+.fast-sheet h1 em{font-style:italic;color:#254ac0}
+.fast-sheet h2{font-size:clamp(23px,5vw,39px)}
+.fast-art{margin:0;position:relative;border:1px solid #20325d;background:#d7e3f9}
+.fast-art img{display:block;width:100%;height:clamp(95px,24vw,206px);object-fit:cover;object-position:center}
+.fast-art figcaption{position:absolute;top:6px;left:6px;background:#254ac0;color:#fff;padding:5px 6px;font:800 9px ui-monospace,monospace;letter-spacing:.06em;border-left:3px solid #ff8d47}
+@media(max-width:660px){.fast-brand small{display:none}}
+@media(max-width:580px){
+  rally-fastbreak-nav{display:block}
+  rally-fastbreak-nav[data-enhanced] [data-toggle]{display:inline-flex}
+  .fast-fold{position:relative}
+  .fast-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:hidden}
+  .fast-links a{min-height:44px;border-top:1px solid #495c86}
+  rally-fastbreak-nav[data-enhanced] .fast-fold{display:grid;grid-template-rows:0fr;opacity:0;pointer-events:none;clip-path:polygon(0 0,100% 0,100% 22%,0 0);transition:grid-template-rows .23s cubic-bezier(.16,.77,.24,1),opacity .14s ease,clip-path .24s cubic-bezier(.16,.77,.24,1)}
+  rally-fastbreak-nav[data-open] .fast-fold{grid-template-rows:1fr;opacity:1;pointer-events:auto;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+  rally-fastbreak-nav[data-enhanced] .fast-fold::after{content:'';position:absolute;pointer-events:none;left:0;right:0;bottom:0;height:3px;background:var(--fast-orange);transform:skewX(-22deg) scaleX(0);transform-origin:left;transition:transform .24s cubic-bezier(.16,.77,.24,1)}
+  rally-fastbreak-nav[data-open] .fast-fold::after{transform:skewX(-22deg) scaleX(1)}
+}
+@media(prefers-reduced-motion:reduce){rally-fastbreak-nav[data-enhanced] .fast-fold,rally-fastbreak-nav[data-enhanced] .fast-fold::after,.fast-header [data-toggle] svg{transition:none}}
