@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Warmup Range · Rally Panel</title>
+<link rel="stylesheet" href="./warmup-range.css"><script type="module" src="./warmup-range.js"></script></head>
+<body class="warmup-demo"><main class="warmup-sheet">
+<div class="warmup-mast"><span>RALLY PANEL / 03</span><span>TRAINING BLOCK • INTERVAL</span></div>
+<header><p>COURT ONE / CHECK-IN DESK</p><h1>Mark the <i>warmup.</i></h1><p>Choose a practice window from 15:00 to 17:00. A warmup must last 15–60 minutes.</p></header>
+<rally-warmup-range>
+<form>
+ <figure class="warmup-art"><img src="./warmup-track.webp" width="1536" height="1024" alt=""><figcaption>FLOOR PLAN / WARMUP LANE</figcaption></figure>
+ <div class="warmup-lane">
+  <div class="warmup-track" aria-hidden="true"><div class="warmup-filled"></div><i class="warmup-start"></i><i class="warmup-end"></i></div>
+  <div class="warmup-edge"><span>15:00</span><span>17:00</span></div>
+ </div>
+ <div class="warmup-controls">
+  <label for="warmup-start">Start <output aria-hidden="true" data-start for="warmup-start">15:20</output><input id="warmup-start" type="range" name="start" min="900" max="1020" step="5" value="920" aria-describedby="warmup-hint"></label>
+  <label for="warmup-end">End <output aria-hidden="true" data-end for="warmup-end">15:50</output><input id="warmup-end" type="range" name="end" min="900" max="1020" step="5" value="950" aria-describedby="warmup-hint"></label>
+ </div>
+ <p id="warmup-hint">Each control stays within the allowed span and cannot cross the other handle.</p>
+ <p role="status" data-status>30-minute window.</p>
+ <div class="warmup-actions"><button type="reset">Reset window</button><button type="button" data-cancel disabled>Cancel edits</button><button type="submit">Set local block</button></div>
+</form>
+</rally-warmup-range>
+</main></body></html>
