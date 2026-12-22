@@ -1,0 +1,32 @@
+{
+  "name": "@brajesh31-dev/rally-panel-ui",
+  "version": "0.1.0",
+  "description": "Original sports-manga web controls",
+  "license": "MIT",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rally-panel-ui.git"
+  },
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "README.md",
+    "LICENSE",
+    "docs",
+    "court-toggle",
+    "serve-select",
+    "warmup-range",
+    "fastbreak-nav",
+    "score-stepper",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node tools/verify-catalog.cjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
