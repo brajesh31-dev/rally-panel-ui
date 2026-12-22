@@ -1,0 +1,5 @@
+# Changelog
+
+## 0.1.0
+
+First five original art-driven controls: Court Toggle, Serve Select, Warmup Range, Fastbreak Nav, Score Stepper. Separate HTML, JavaScript, CSS and WebP assets; native form/keyboard/mobile behavior, reversible state and reduced motion. Verified local archive workflow and Pages Actions gate.
