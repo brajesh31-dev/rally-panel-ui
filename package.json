@@ -26,7 +26,12 @@
     "kit-contrast",
     "fixture-filter",
     "sideline-notice",
-    "practice-slot"
+    "practice-slot",
+    "budget-bench",
+    "replay-compare",
+    "match-calendar",
+    "final-whistle",
+    "playbook-tabs"
   ],
   "scripts": {
     "test": "node tools/verify-catalog.cjs"
