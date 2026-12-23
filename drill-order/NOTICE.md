@@ -1,0 +1,1 @@
+Drill Order was made for Rally Panel UI. Its original generated 1600×840 WebP depicts a fictional volleyball practice circuit and uses no outside or franchise artwork. Working drill cards are native DOM separate from the image. See LICENSE for MIT-licensed code.
