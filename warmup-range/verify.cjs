@@ -56,9 +56,25 @@ const sourceOnly=process.argv.includes('--source-only'),pack=process.argv.includ
    assert(await start.evaluate(e=>e===document.activeElement));
    assert(await host.evaluate(e=>e.hasAttribute('data-applied')));
    await press(reset);
-   await page.waitForFunction(()=>document.querySelector('rally-warmup-range').interval?.start===920);
    await verify(920,950);
    assert(!(await host.evaluate(e=>e.hasAttribute('data-applied'))));
+   // Reset again from a window whose lower end bound exceeds the default end.
+   // Read immediately in the same task so a delayed restore cannot mask clamping.
+   await start.press('Home');await end.press('End');await start.press('End');
+   await verify(945,960);
+   const immediate=await host.evaluate(el=>{
+    const form=el.querySelector('form');form.reset();
+    return {interval:el.interval,values:Object.fromEntries(new FormData(form)),
+      start:el.querySelector('[name=start]').getAttribute('aria-valuetext'),
+      end:el.querySelector('[name=end]').getAttribute('aria-valuetext'),
+      status:el.querySelector('[data-status]').textContent};
+   });
+   assert.deepEqual(immediate,{
+    interval:{start:920,end:950,duration:30},values:{start:'920',end:'950'},
+    start:'15:20',end:'15:50',status:'30-minute window.'
+   });
+   await verify(920,950);
+   assert.deepEqual(await host.evaluate(e=>e.events),[{start:945,end:960,duration:15}]);
    if(width<500){
     const box=await start.boundingBox();
     await page.touchscreen.tap(box.x+box.width*.91,box.y+box.height/2);
