@@ -1,0 +1,12 @@
+{
+ "name":"@brajesh31-dev/rally-timeout-clock",
+ "version":"0.1.0",
+ "description":"Monotonic local countdown with pause/resume and exact progress",
+ "type":"module",
+ "license":"MIT",
+ "author":"Brajesh Kumar",
+ "repository":{"type":"git","url":"git+https://github.com/brajesh31-dev/rally-panel-ui.git","directory":"timeout-clock"},
+ "files":["index.html","timeout-clock.js","timeout-clock.css","*.webp","README.md","LICENSE","NOTICE.md"],
+ "exports":{".":"./timeout-clock.js","./style.css":"./timeout-clock.css","./demo":"./index.html"},
+ "publishConfig":{"access":"public"}
+}
