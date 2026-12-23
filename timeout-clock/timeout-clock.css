@@ -1,0 +1,34 @@
+.timeout-demo{margin:0;background:#f1f4f8;color:#132742;font:15px/1.4 Arial,sans-serif}
+.timeout-page{box-sizing:border-box;width:min(100%,850px);margin:auto;padding:20px 22px 29px}
+.timeout-mast{display:flex;justify-content:space-between;gap:8px;border-top:5px solid #132742;border-bottom:1px solid #132742;padding:7px 0 8px}
+.timeout-mast,.timeout-page header p:first-child,.timeout-desk figcaption,.timeout-board label,.timeout-actions button,.timeout-clockface span{font:800 10px/1.2 ui-monospace,monospace;letter-spacing:.08em}
+.timeout-page>header{margin:16px 0}.timeout-page>header p{margin:5px 0}.timeout-page>header p:first-child{color:#254ca6}
+.timeout-page h1{margin:6px 0 9px;font:900 clamp(38px,7.4vw,71px)/.95 Arial,sans-serif;letter-spacing:-.075em}
+.timeout-page h1 i{color:#254ca6}
+rally-timeout-clock{display:block;--navy:#132742;--blue:#254ca6;--coral:#fc9269;--white:#fff}
+rally-timeout-clock form{border:2px solid var(--navy);background:var(--white);box-shadow:4px 4px var(--navy)}
+.timeout-desk{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.timeout-desk figure{min-width:0;margin:0;display:flex;flex-direction:column;background:var(--navy);color:var(--white)}
+.timeout-desk img{display:block;width:100%;height:0;flex:1;min-height:225px;object-fit:cover;object-position:50% 52%}
+.timeout-desk figcaption{padding:7px 8px}
+.timeout-board{min-width:0;padding:11px}
+.timeout-board label{display:block;margin-bottom:4px}
+.timeout-board input[type=number]{width:min(100%,135px);box-sizing:border-box;height:44px;border:1px solid #7a91b3;border-radius:0;background:#edf3ff;color:var(--navy);font:800 17px Arial,sans-serif;padding:4px 7px}
+.timeout-board input[type=number]:disabled{background:#dde4ee;color:#53647c}
+.timeout-board .timeout-sound{display:flex;align-items:center;gap:5px;min-height:35px;font:700 13px Arial,sans-serif;letter-spacing:0}.timeout-sound input{width:18px;height:18px;margin:0;accent-color:var(--blue)}
+[data-sound-status]:empty{display:none}
+#timeout-help,[data-status],[data-sound-status]{margin:4px 0;font-size:12px;color:#435879}
+.timeout-clockface{display:grid;gap:4px;padding:10px 13px;margin:9px 0;background:var(--navy);color:var(--white);border-left:5px solid var(--blue)}
+.timeout-clockface span{color:#b9c9e7}
+.timeout-clockface time{font:900 clamp(62px,11vw,105px)/.92 ui-monospace,monospace;letter-spacing:-.09em;font-variant-numeric:tabular-nums}
+.timeout-clockface progress{width:100%;height:12px;accent-color:var(--coral)}
+[data-timer=running] .timeout-clockface{border-left-color:var(--coral)}
+[data-timer=paused] .timeout-clockface{border-left-color:#9aaccd}
+[data-timer=paused] .timeout-clockface time{color:#b9c9e7}
+[data-timer=complete] .timeout-clockface time{color:var(--coral)}
+.timeout-actions{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0}
+.timeout-actions button{min-height:44px;border:1px solid var(--navy);padding:4px 7px;color:var(--navy);background:var(--white);cursor:pointer}
+.timeout-actions button[data-toggle]{background:var(--navy);color:var(--white)}
+.timeout-actions button:disabled{background:#e5eaf1;color:#52617a;cursor:not-allowed}
+rally-timeout-clock :is(button,input):focus-visible{outline:3px dashed var(--blue);outline-offset:2px}
+@media(max-width:560px){.timeout-page{padding:13px 12px 23px}.timeout-mast{font-size:8.5px}.timeout-page>header{margin:13px 0}.timeout-desk{grid-template-columns:1fr}.timeout-desk img{height:auto;min-height:0;aspect-ratio:2.45;object-position:50% 39%}.timeout-board{padding:8px}}
