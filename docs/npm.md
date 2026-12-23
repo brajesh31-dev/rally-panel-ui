@@ -19,6 +19,11 @@ Each component and the full kit can be packed locally. Planned npm names only; n
 | Match Calendar | `npm pack ./match-calendar` | `@brajesh31-dev/rally-match-calendar` |
 | Final Whistle | `npm pack ./final-whistle` | `@brajesh31-dev/rally-final-whistle` |
 | Playbook Tabs | `npm pack ./playbook-tabs` | `@brajesh31-dev/rally-playbook-tabs` |
+| Drill Order | `npm pack ./drill-order` | `@brajesh31-dev/rally-drill-order` |
+| Film Intake | `npm pack ./film-intake` | `@brajesh31-dev/rally-film-intake` |
+| Timeout Clock | `npm pack ./timeout-clock` | `@brajesh31-dev/rally-timeout-clock` |
+| Match Review | `npm pack ./match-review` | `@brajesh31-dev/rally-match-review` |
+| Export Ticket | `npm pack ./export-ticket` | `@brajesh31-dev/rally-export-ticket` |
 | Umbrella | `npm pack` | `@brajesh31-dev/rally-panel-ui` |
 
 Load the packaged module and style, then use the component demo markup. Consult its README for the real API and FormData behavior. No network calls are simulated as completed.
