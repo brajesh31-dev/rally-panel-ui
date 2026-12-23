@@ -1,6 +1,6 @@
 # Roadmap — 20 distinct components
 
-The randomly chosen target is 20 usable controls, not 20 reskins. The initial fifteen have dedicated original artwork and passed strict local browser and package verification. GitHub upload and Pages deployment remain separate release gates.
+The randomly chosen target is 20 usable controls, not 20 reskins. All twenty have dedicated original artwork and passed strict local browser and package verification. GitHub upload and Pages deployment remain separate release gates.
 
 | Range | Planned jobs |
 |---|---|
