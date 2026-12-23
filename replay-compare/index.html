@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Replay Compare • Rally Panel UI</title>
+<link rel="stylesheet" href="./replay-compare.css">
+<script type="module" src="./replay-compare.js"></script>
+</head>
+<body class="rp-demo">
+<main class="rp-page">
+ <header class="rp-mast"><span>RALLY PANEL UI</span><span>12 / SHOT MECHANICS</span></header>
+ <div class="rp-heading">
+  <div><p>COACH’S FILM STRIP</p><h1>Replay <em>Compare.</em></h1></div>
+  <p>Compare the gather and release in two illustrated set-shot positions. This is a still-image comparison, not a video.</p>
+ </div>
+ <section class="rp-layout" data-replay-compare aria-label="Basketball set-shot comparison">
+  <figure class="rp-proof">
+   <div id="rally-shot-frames" class="rp-viewport" data-view role="img" aria-label="Left: Gather. Right: Release.">
+    <div class="rp-tile rp-right"><img src="./set-shot-sprite.webp" width="1600" height="600" alt=""></div>
+    <div class="rp-tile rp-left"><img src="./set-shot-sprite.webp" width="1600" height="600" alt=""></div>
+    <span class="rp-line" data-divider aria-hidden="true"><span>↔</span></span>
+   </div>
+   <figcaption class="rp-captions">
+    <div><span>LEFT</span><strong data-left-caption>Gather · 50%</strong></div>
+    <div><span>RIGHT</span><strong data-right-caption>Release · 50%</strong></div>
+   </figcaption>
+  </figure>
+  <form>
+   <label class="rp-rangebox"><span>Left image reveal</span>
+    <input name="reveal" type="range" min="0" max="100" step="1" value="50" aria-controls="rally-shot-frames" aria-valuetext="Left Gather: 50%. Right Release: 50%.">
+   </label>
+   <div class="rp-buttons"><button type="button" data-swap>Swap sides</button><button type="reset">Reset comparison</button></div>
+   <p data-readout aria-hidden="true">50% left · 50% right</p>
+   <p class="rp-sr" role="status" data-status></p>
+  </form>
+ </section>
+ <footer class="rp-foot">TWO STILL FRAMES / NO PLAYBACK OR TRACKING</footer>
+</main>
+</body>
+</html>
