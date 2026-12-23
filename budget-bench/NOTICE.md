@@ -1,0 +1,1 @@
+Budget Bench was made for Rally Panel UI. Its original generated 1600×840 WebP depicts fictional sporting equipment at a gym bench, with no outside or franchise artwork. Allocation discs are functional DOM elements separate from the illustration. See LICENSE for MIT-licensed code.
