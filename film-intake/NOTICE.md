@@ -1,0 +1,1 @@
+Film Intake's original code and demo copy are covered by MIT. Film Caddy (`film-caddy.webp`, 1080×450, 187,832 bytes) is original OpenAI ImageGen sports-manga artwork made for this component. No copied imagery, recognizable athlete, third-party video, branding, audio or CDN dependency is included.
