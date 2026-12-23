@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/rally-final-whistle",
+  "version": "0.1.0",
+  "description": "Sports-manga native confirmation dialog for local lineup removal and undo",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rally-panel-ui.git"
+  },
+  "files": [
+    "index.html",
+    "final-whistle.js",
+    "final-whistle.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "exports": {
+    ".": "./final-whistle.js",
+    "./style.css": "./final-whistle.css",
+    "./demo": "./index.html"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
