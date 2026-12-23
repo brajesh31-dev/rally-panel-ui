@@ -1,0 +1,13 @@
+{
+  "name":"@brajesh31-dev/rally-roster-lineup",
+  "version":"0.1.0",
+  "description":"Native sports-manga starting lineup editor with unique assignments, draft and undo",
+  "type":"module",
+  "license":"MIT",
+  "author":"Brajesh Kumar",
+  "repository":{"type":"git","url":"git+https://github.com/brajesh31-dev/rally-panel-ui.git","directory":"roster-lineup"},
+  "files":["index.html","roster-lineup.js","roster-lineup.css","roster-lineup.webp","README.md","LICENSE","NOTICE.md","verify.cjs"],
+  "exports":{".":"./roster-lineup.js","./style.css":"./roster-lineup.css","./demo":"./index.html"},
+  "scripts":{"test":"node verify.cjs"},
+  "publishConfig":{"access":"public"}
+}
