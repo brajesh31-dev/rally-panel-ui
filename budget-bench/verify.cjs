@@ -19,7 +19,7 @@ if (!functionalOnly) {
 execFileSync(process.execPath, ['--check', path.join(__dirname, slug + '.js')]);
 
 function checkPackage() {
-  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'koma-' + slug + '-'));
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'rally-' + slug + '-'));
   const env = { ...process.env, npm_config_cache: path.join(temp, 'cache') };
   try {
     const [packed] = JSON.parse(execFileSync('npm', ['pack', '--offline', '--ignore-scripts', '--json', '--pack-destination', temp], { cwd: __dirname, env }));
