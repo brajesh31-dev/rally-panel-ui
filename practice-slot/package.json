@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/rally-practice-slot",
+  "version": "0.1.0",
+  "description": "Capacity-aware practice time choice with native form controls",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rally-panel-ui.git",
+    "directory": "practice-slot"
+  },
+  "files": [
+    "index.html",
+    "practice-slot.js",
+    "practice-slot.css",
+    "court-signup-rack.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./practice-slot.js",
+    "./style.css": "./practice-slot.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  }
+}
