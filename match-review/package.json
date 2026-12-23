@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/rally-match-review",
+  "version": "0.1.0",
+  "description": "Sports-manga local practice registration, editable review, and confirmation",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rally-panel-ui.git"
+  },
+  "files": [
+    "index.html",
+    "match-review.js",
+    "match-review.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "exports": {
+    ".": "./match-review.js",
+    "./style.css": "./match-review.css",
+    "./demo": "./index.html"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
