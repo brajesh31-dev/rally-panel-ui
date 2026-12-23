@@ -14,6 +14,11 @@ Each component and the full kit can be packed locally. Planned npm names only; n
 | Fixture Filter | `npm pack ./fixture-filter` | `@brajesh31-dev/rally-fixture-filter` |
 | Sideline Notice | `npm pack ./sideline-notice` | `@brajesh31-dev/rally-sideline-notice` |
 | Practice Slot | `npm pack ./practice-slot` | `@brajesh31-dev/rally-practice-slot` |
+| Budget Bench | `npm pack ./budget-bench` | `@brajesh31-dev/rally-budget-bench` |
+| Replay Compare | `npm pack ./replay-compare` | `@brajesh31-dev/rally-replay-compare` |
+| Match Calendar | `npm pack ./match-calendar` | `@brajesh31-dev/rally-match-calendar` |
+| Final Whistle | `npm pack ./final-whistle` | `@brajesh31-dev/rally-final-whistle` |
+| Playbook Tabs | `npm pack ./playbook-tabs` | `@brajesh31-dev/rally-playbook-tabs` |
 | Umbrella | `npm pack` | `@brajesh31-dev/rally-panel-ui` |
 
 Load the packaged module and style, then use the component demo markup. Consult its README for the real API and FormData behavior. No network calls are simulated as completed.
