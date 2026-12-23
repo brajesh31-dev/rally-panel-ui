@@ -31,7 +31,16 @@
     "replay-compare",
     "match-calendar",
     "final-whistle",
-    "playbook-tabs"
+    "playbook-tabs",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "CODE_OF_CONDUCT.md",
+    "llms.txt",
+    "drill-order",
+    "film-intake",
+    "timeout-clock",
+    "match-review",
+    "export-ticket"
   ],
   "scripts": {
     "test": "node tools/verify-catalog.cjs"
