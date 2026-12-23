@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/rally-export-ticket",
+  "version": "0.1.0",
+  "description": "Local fixture selection, CSV/JSON preview and exact downloadable ticket",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rally-panel-ui.git",
+    "directory": "export-ticket"
+  },
+  "files": [
+    "index.html",
+    "export-ticket.js",
+    "export-ticket.css",
+    "fixture-ticket-printer.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./export-ticket.js",
+    "./style.css": "./export-ticket.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  }
+}
