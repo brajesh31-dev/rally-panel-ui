@@ -29,10 +29,13 @@ export class RallyWarmupRange extends HTMLElement {
    this.#restore(this.#baseline);
    this.#start.focus({preventScroll:true});
   },{signal});
-  this.#form.addEventListener('reset',event=>setTimeout(()=>{
-   if(signal.aborted||event.defaultPrevented)return;
+  this.#form.addEventListener('reset',event=>{
+   if(event.defaultPrevented)return;
+   // A native reset would apply the authored values against today's dynamic
+   // bounds, briefly clamping one endpoint. Restore the pair as one update.
+   event.preventDefault();
    this.#committed=false;this.#baseline=this.#defaults;this.#restore(this.#defaults);
-  },0),{signal});
+  },{signal});
   this.#form.addEventListener('submit',event=>{
    event.preventDefault();
    const value=this.interval;
