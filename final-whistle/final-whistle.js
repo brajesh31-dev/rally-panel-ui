@@ -21,12 +21,12 @@ export class RallyFinalWhistle extends HTMLElement {
       this.#confirmName.textContent=option.textContent;
       this.#dialog.showModal();this.#cancel.focus();
     },opts);
-    this.#cancel.addEventListener('click',()=>this.#dialog.close(),opts);
+    this.#cancel.addEventListener('click',()=>this.#close(),opts);
     this.#confirm.addEventListener('click',()=>this.#remove(),opts);
+    this.#dialog.addEventListener('cancel',event=>{event.preventDefault();this.#close();},opts);
     this.#dialog.addEventListener('close',()=>{
-      const returnTo=this.#return;
-      this.#target=undefined;this.#return=undefined;
-      if(this.isConnected&&returnTo?.isConnected)returnTo.focus({preventScroll:true});
+      // The native close event is deferred; never clear a newly opened dialog's target.
+      if(!this.#dialog.open)this.#close();
     },opts);
     this.#undo.addEventListener('click',()=>this.#restore(),opts);
     this.#render();
@@ -38,16 +38,23 @@ export class RallyFinalWhistle extends HTMLElement {
     if(this.#dialog?.open)this.#dialog.close();
   }
 
+  #close(){
+    const returnTo=this.#return;
+    // Release the pending removal before closing, so immediate undo/reopen is valid.
+    this.#target=undefined;this.#return=undefined;
+    if(this.#dialog.open)this.#dialog.close();
+    if(this.isConnected&&returnTo?.isConnected)returnTo.focus({preventScroll:true});
+  }
   #remove(){
     if(!this.#dialog.open||!this.#target)return;
     const option=this.#target,index=Array.from(this.#select.options).indexOf(option);
-    if(index<0){this.#dialog.close();return;}
+    if(index<0){this.#close();return;}
     this.#history.push({option,index});option.remove();
     if(this.#select.options.length)this.#select.selectedIndex=Math.min(index,this.#select.options.length-1);
     this.#render();
     this.#status.textContent=`${option.textContent} removed locally. Undo is available.`;
     this.#return=this.#select.options.length?this.#review:this.#undo;
-    this.#dialog.close();
+    this.#close();
     this.#animate(true);
     this.#emit('remove',option);
   }
