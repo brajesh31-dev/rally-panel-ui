@@ -1,0 +1,13 @@
+{
+  "name":"@brajesh31-dev/rally-drill-order",
+  "version":"0.1.0",
+  "description":"Native sports-manga workout reorder list with drag, keyboard, cancellation and undo",
+  "type":"module",
+  "license":"MIT",
+  "author":"Brajesh Kumar",
+  "repository":{"type":"git","url":"git+https://github.com/brajesh31-dev/rally-panel-ui.git","directory":"drill-order"},
+  "files":["index.html","drill-order.js","drill-order.css","drill-circuit.webp","README.md","LICENSE","NOTICE.md","verify.cjs"],
+  "exports":{".":"./drill-order.js","./style.css":"./drill-order.css","./demo":"./index.html"},
+  "scripts":{"test":"node verify.cjs"},
+  "publishConfig":{"access":"public"}
+}
