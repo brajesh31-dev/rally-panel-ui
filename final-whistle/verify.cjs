@@ -69,6 +69,11 @@ const behaviorOnly=process.argv.includes('--behavior-only');
        ['remove','east','south'],['undo','east','east'],['remove','east','south'],['remove','south','north'],['remove','north',null],
        ['undo','north','north'],['undo','south','south'],['undo','east','east']
      ]);
+     // A native dialog restores focus before its asynchronous close event; undo must work in the same task.
+     assert.deepEqual(await root.evaluate(el=>{
+       el.querySelector('[data-review]').click();el.querySelector('[data-confirm]').click();el.querySelector('[data-undo]').click();
+       return [el.fixtureIds,el.selected,el.events.slice(-2).map(e=>e.action)];
+     }),[initial,'east',['remove','undo']]);
      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
      if(!behaviorOnly){
        const dimensions=await page.locator('.whistle-art img').evaluate(async el=>{await el.decode();return [el.naturalWidth,el.naturalHeight];});
