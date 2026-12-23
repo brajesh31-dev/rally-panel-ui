@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Playbook Tabs · Rally Panel</title><link rel="stylesheet" href="./playbook-tabs.css"><script type="module" src="./playbook-tabs.js"></script></head>
+<body class="rp-playbook-page"><main class="rp-playbook-gym">
+  <header class="rp-playbook-mast"><span>RALLY PANEL / NAVIGATION</span><span>PLAY 015</span></header>
+  <div class="rp-playbook-intro"><header><p class="rp-playbook-kicker">THE SCOUTING FOLD</p><h1>Playbook <em>Tabs.</em></h1><p>Open a scouting sheet to review a different play. Use arrows to reach another tab, then Enter or Space to open it.</p></header>
+  <figure><img src="./folded-scouting-sheets.webp" width="1440" height="600" alt="" decoding="async"><figcaption>FIG. 15 / THE COURTSIDE FOLD</figcaption></figure></div>
+  <rally-playbook-tabs>
+    <div data-tablist aria-label="Volleyball plays">
+      <button type="button" id="play-serve" data-tab aria-controls="panel-serve" aria-selected="true">Serve receive</button>
+      <button type="button" id="play-attack" data-tab aria-controls="panel-attack" aria-selected="false">Quick attack</button>
+      <button type="button" id="play-defend" data-tab aria-controls="panel-defend" aria-selected="false">Backcourt cover</button>
+    </div>
+    <div data-sheets>
+      <section id="panel-serve" aria-labelledby="play-serve" data-sheet>
+        <p class="rp-playbook-tag">SHEET 01 / FIRST CONTACT</p><h2>Serve receive</h2>
+        <p>Passers split the court into three lanes. The setter starts clear of the seams and moves only after the first contact.</p>
+        <ul><li>Call the ball early.</li><li>Send the pass about a metre inside the net.</li></ul>
+      </section>
+      <section id="panel-attack" aria-labelledby="play-attack" data-sheet>
+        <p class="rp-playbook-tag">SHEET 02 / SECOND CONTACT</p><h2>Quick attack</h2>
+        <p>The middle hitter approaches as the pass rises. The setter reads the blocker and sends a short first-tempo set.</p>
+        <ul><li>Show the block a full approach.</li><li>If the pass pulls off the net, switch to a high outside set.</li></ul>
+      </section>
+      <section id="panel-defend" aria-labelledby="play-defend" data-sheet>
+        <p class="rp-playbook-tag">SHEET 03 / DEFENSIVE SHAPE</p><h2>Backcourt cover</h2>
+        <p>The deep defender shades cross-court while the short defender watches the tip. The off-blocker closes the line.</p>
+        <ul><li>Hold your base until the hitter commits.</li><li>Call short deflections so the next contact stays clear.</li></ul>
+      </section>
+    </div>
+  </rally-playbook-tabs>
+</main></body></html>
