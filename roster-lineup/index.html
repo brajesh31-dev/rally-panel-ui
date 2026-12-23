@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Team Roster | Rally Panel</title><link rel="stylesheet" href="roster-lineup.css"><script type="module" src="roster-lineup.js"></script></head>
+<body class="roster-demo"><main class="roster-page">
+<header class="roster-mast"><span>RALLY PANEL / SIDELINE BOARD</span><span>06 · TEAM ROSTER</span></header>
+<div class="roster-title"><div><p>MATCH ORGANIZER / STARTING THREE</p><h1>Set the <em>lineup.</em></h1></div><p>Fill each slot with one starter. Selecting someone already on court swaps the two players.</p></div>
+<figure class="roster-art"><img src="roster-lineup.webp" alt="A volleyball coach adjusts a magnetic lineup board on the sideline" width="1600" height="840"><figcaption>COURT 02 / LINEUP CHECK</figcaption></figure>
+<form class="roster-form" data-roster-form>
+<rally-roster-lineup>
+<div class="roster-desk">
+<h2>Starting lineup <span data-roster-phase>CONFIRMED</span></h2>
+<div class="roster-line" data-roster-role="setter"><label for="roster-setter">Setter</label><span class="roster-card-slot" data-roster-card aria-hidden="true"></span><select id="roster-setter" data-roster-choice disabled><option value="mina" selected>08 · Mina Vale</option><option value="sora">11 · Sora Bell</option><option value="ren">03 · Ren Cole</option><option value="kai">16 · Kai Arden</option><option value="noa">02 · Noa Ellis</option></select><input type="hidden" data-roster-value name="starters[setter]" value="mina"></div>
+<div class="roster-line" data-roster-role="outside"><label for="roster-outside">Outside hitter</label><span class="roster-card-slot" data-roster-card aria-hidden="true"></span><select id="roster-outside" data-roster-choice disabled><option value="mina">08 · Mina Vale</option><option value="sora" selected>11 · Sora Bell</option><option value="ren">03 · Ren Cole</option><option value="kai">16 · Kai Arden</option><option value="noa">02 · Noa Ellis</option></select><input type="hidden" data-roster-value name="starters[outside]" value="sora"></div>
+<div class="roster-line" data-roster-role="libero"><label for="roster-libero">Libero</label><span class="roster-card-slot" data-roster-card aria-hidden="true"></span><select id="roster-libero" data-roster-choice disabled><option value="mina">08 · Mina Vale</option><option value="sora">11 · Sora Bell</option><option value="ren" selected>03 · Ren Cole</option><option value="kai">16 · Kai Arden</option><option value="noa">02 · Noa Ellis</option></select><input type="hidden" data-roster-value name="starters[libero]" value="ren"></div>
+</div>
+<div class="roster-tools"><button type="button" data-roster-apply disabled>Apply lineup</button><button type="button" data-roster-cancel disabled>Cancel draft</button><button type="button" data-roster-undo disabled>Undo apply</button><button type="reset">Reset</button></div>
+<p class="roster-status" data-roster-status role="status">The form holds the confirmed lineup.</p>
+</rally-roster-lineup>
+</form>
+<p class="roster-note">LOCAL DEMO / Applying changes this form only. Nothing is sent or saved.</p>
+</main></body></html>

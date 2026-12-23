@@ -1,0 +1,3 @@
+# Rally Panel original illustration — Fastbreak Nav
+
+Original sports-manga stadium concourse establishing shot, 1440×480 WebP. A group of fans in cool-white sidelight walk through an angular cobalt tunnel and exit to a bright indoor basketball court in the distance. Show an unmistakable real horizontal wayfinding sequence with painted chevrons, concrete steps and upper rails; an orange windbreaker and entrance accent are the only warm spots. Stadium navy shadows, hard cel-ink geometry, pale blue-white highlights and energetic directional speed hatching. Keep destination near center for responsive crop. No readable text, logos, teams, existing art, stock images, or watermark. Save as `stadium-concourse.webp`.

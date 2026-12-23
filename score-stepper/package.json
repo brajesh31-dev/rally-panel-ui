@@ -1,0 +1,13 @@
+{
+  "name": "@brajesh31-dev/rally-score-stepper",
+  "version": "0.1.0",
+  "description": "Bounded whole-number score stepper with a split-flap display and exact form value",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/rally-panel-ui.git","directory":"score-stepper"},
+  "files": ["index.html", "score-stepper.js", "score-stepper.css", "gym-scoreboard.webp", "README.md", "LICENSE", "NOTICE.md", "verify.cjs"],
+  "publishConfig": {"access":"public"},
+  "exports": {".":"./score-stepper.js", "./style.css":"./score-stepper.css", "./demo":"./index.html"},
+  "scripts": {"test":"node verify.cjs"}
+}

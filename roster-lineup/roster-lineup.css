@@ -1,0 +1,32 @@
+.roster-demo{margin:0;background:#f6f8fb;color:#11233d;color-scheme:light}
+.roster-page{box-sizing:border-box;max-width:1000px;margin:auto;padding:clamp(11px,3.1vw,28px);font-family:system-ui,sans-serif}
+.roster-page *{box-sizing:border-box}
+.roster-mast{display:flex;justify-content:space-between;gap:10px;border-top:3px solid #11233d;border-bottom:1px solid #11233d;padding:8px 0;margin-bottom:10px;font:850 clamp(9px,1.25vw,12px)/1.4 ui-monospace,monospace;letter-spacing:.08em}
+.roster-title{display:grid;grid-template-columns:minmax(0,1fr) minmax(145px,220px);gap:8px;align-items:end;margin-bottom:10px}
+.roster-title h1{margin:3px 0 0;font:950 italic clamp(38px,7.2vw,75px)/.87 system-ui,sans-serif;letter-spacing:-.082em;text-transform:uppercase}
+.roster-title h1 em{color:#1d55d7;font-style:inherit}
+.roster-title div p{margin:0;font:850 10px/1.35 ui-monospace,monospace;letter-spacing:.08em;color:#1b4bc8}
+.roster-title>p{margin:0;font:750 12px/1.4 system-ui,sans-serif}
+.roster-art{position:relative;margin:0 0 9px;border:2px solid #11233d;box-shadow:4px 4px #1d55d7;background:#eaf0ff}
+.roster-art img{display:block;width:100%;height:clamp(120px,23vw,208px);object-fit:cover;object-position:center 50%}
+.roster-art figcaption{position:absolute;bottom:0;left:0;padding:6px 7px;background:#11233d;color:#fff;font:850 10px/1 ui-monospace,monospace;letter-spacing:.07em}
+.roster-form{margin:0}
+rally-roster-lineup{--ros-ink:#11233d;--ros-paper:#f9fbff;--ros-blue:#1d55d7;--ros-coral:#fe6347;display:block;background:var(--ros-paper);color:var(--ros-ink);border:2px solid;box-shadow:4px 4px var(--ros-blue)}
+rally-roster-lineup *{box-sizing:border-box}
+.roster-desk h2{display:flex;justify-content:space-between;align-items:center;gap:6px;margin:0;padding:6px 8px;background:var(--ros-ink);color:var(--ros-paper);font:850 12px/1.3 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase}
+.roster-desk h2 span{padding:2px 4px;background:#dce6ff;color:var(--ros-ink);font-size:10px}
+[data-roster-dirty] .roster-desk h2 span{background:var(--ros-coral)}
+.roster-line{display:grid;grid-template-columns:minmax(83px,.65fr) minmax(116px,1fr) minmax(123px,.81fr);gap:5px;align-items:center;padding:5px 7px;border-bottom:1px solid #8292b9}
+.roster-line label{font:800 11px/1.3 ui-monospace,monospace;text-transform:uppercase;color:#254376}
+.roster-card-slot{display:block;min-width:0;min-height:34px;position:relative;padding:2px 0;border-left:2px solid #1d55d7}
+.roster-plate{display:flex;position:relative;align-items:center;gap:4px;min-height:33px;padding:3px 5px;border:1px solid #11233d;border-left:0;background:#e4edff;color:var(--ros-ink);box-shadow:2px 2px #afc4ff;font:850 12px/1.2 system-ui,sans-serif;overflow-wrap:anywhere}
+.roster-plate b{flex:none;min-width:18px;color:#1a4ccc;font:950 12px/1 ui-monospace,monospace}
+.roster-line select,.roster-tools button{width:100%;min-width:0;min-height:42px;padding:4px;border:1px solid var(--ros-ink);background:#fff;color:var(--ros-ink);font:800 11px/1.25 system-ui,sans-serif}
+.roster-tools{display:flex;flex-wrap:wrap;gap:5px;padding:6px 7px}
+.roster-tools button{width:auto;min-height:38px;padding:4px 7px;cursor:pointer}
+.roster-tools [data-roster-apply]:not(:disabled){background:var(--ros-blue);color:#fff}
+.roster-tools button:disabled{opacity:.54;cursor:default}
+rally-roster-lineup :focus-visible{outline:2px solid var(--ros-blue);outline-offset:2px}
+.roster-status,.roster-note{margin:0;padding:0 7px 6px;min-height:13px;font:800 10px/1.35 ui-monospace,monospace;color:#294b82}
+.roster-note{padding:9px 0 0}
+@media(max-width:620px){.roster-title{grid-template-columns:1fr;gap:5px}.roster-title>p{font-size:11px}.roster-line{grid-template-columns:minmax(54px,.58fr) minmax(0,1fr) minmax(94px,.86fr);padding-inline:4px}.roster-line label,.roster-line select{font-size:10px}.roster-plate{padding-inline:2px;font-size:10px}.roster-plate b{min-width:14px;font-size:10px}}

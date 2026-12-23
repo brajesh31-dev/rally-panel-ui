@@ -1,0 +1,1 @@
+Team Roster was made for Rally Panel UI. The original generated 1600×840 WebP depicts a fictional volleyball sideline clipboard, with no external or franchise artwork. The working player plates are native DOM, separate from the illustration. See LICENSE for MIT-licensed code.

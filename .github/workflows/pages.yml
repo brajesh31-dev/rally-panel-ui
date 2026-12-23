@@ -1,0 +1,51 @@
+name: Verify and deploy Rally Panel
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: npm install --prefix "$RUNNER_TEMP/rally-pw" --ignore-scripts --no-audit --no-fund playwright@1.56.0
+      - run: |
+          "$RUNNER_TEMP/rally-pw/node_modules/.bin/playwright" install --with-deps --only-shell chromium
+      - name: Verify actual catalog, browser and packages
+        env:
+          PLAYWRIGHT_MODULE: ${{ runner.temp }}/rally-pw/node_modules/playwright
+        run: |
+          node -e 'if (!require("./package.json").files.some(d => require("fs").existsSync(d+"/package.json"))) throw new Error("No verified component in release")'
+          node tools/verify-catalog.cjs
+          node tools/verify-gallery.cjs
+          bash tools/verify-standalone.sh
+          bash tools/verify-pack.sh
+      - name: Assemble only verified gallery files
+        run: |
+          node - <<'JS'
+          const fs=require('node:fs'),path=require('node:path');const p=require('./package.json');
+          fs.mkdirSync('_site');
+          for(const f of p.files){if(fs.existsSync(f)){fs.cpSync(f,path.join('_site',f),{recursive:true});}}
+          JS
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: _site
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Deploy verified gallery
+        id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346

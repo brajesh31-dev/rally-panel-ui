@@ -1,0 +1,30 @@
+.fixture-demo{margin:0;background:#f1f4f8;color:#132742;font:15px/1.4 Arial,sans-serif}
+.fixture-page{box-sizing:border-box;width:min(100%,890px);margin:auto;padding:20px 22px 29px}
+.fixture-mast{display:flex;justify-content:space-between;gap:8px;border-top:5px solid #132742;border-bottom:1px solid #132742;padding:7px 0 8px}
+.fixture-mast,.fixture-page header p:first-child,.fixture-controls label,.fixture-controls button,.fixture-meta time{font:800 10px/1.2 ui-monospace,monospace;letter-spacing:.08em}
+.fixture-page>header{margin:16px 0}.fixture-page>header p{margin:5px 0}.fixture-page>header p:first-child{color:#254ca6}
+.fixture-page h1{margin:6px 0 9px;font:900 clamp(38px,7.4vw,71px)/.95 Arial,sans-serif;letter-spacing:-.075em}
+.fixture-page h1 i{color:#254ca6}
+rally-fixture-filter{display:block;--navy:#132742;--blue:#254ca6;--coral:#fc9269;--white:#fff}
+.fixture-controls{display:flex;gap:6px;flex-wrap:wrap;align-items:end;padding:7px 8px;border:2px solid var(--navy);background:var(--white)}
+.fixture-controls label{display:grid;flex:1;min-width:min(100%,126px);gap:4px}
+.fixture-controls :is(select,input){box-sizing:border-box;width:100%;min-width:0;min-height:44px;border:1px solid #7d91b0;border-radius:0;padding:4px 6px;background:#f5f8ff;color:var(--navy);font:400 16px Arial,sans-serif}
+.fixture-controls button{min-height:44px;padding:4px 7px;color:var(--white);background:var(--navy);border:1px solid var(--navy);cursor:pointer}
+.fixture-controls :is(button,select,input):focus-visible{outline:3px dashed var(--blue);outline-offset:2px}
+[data-count],[data-empty]{margin:7px 0;color:#405574;font-size:13px;font-weight:bold}
+[data-empty]{border:1px dashed #7a8ba8;background:#f8faff;padding:8px}
+.fixture-preload{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+.fixture-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0;padding:0;list-style:none}
+.fixture-cards li{min-width:0;border:1px solid var(--navy);background:var(--white);box-shadow:2px 2px var(--navy)}
+.fixture-cards li[hidden]{display:none}
+.fixture-cards article{display:grid;grid-template-columns:minmax(60px,.38fr) minmax(0,1fr);height:100%}
+.fixture-art{min-height:90px;background:#dbe7fc url('./fixture-triptych.webp') no-repeat 0% 50% / 300% auto;border-right:1px solid var(--navy)}
+[data-sport=volleyball] .fixture-art{background-position:50% 49%}
+[data-sport=futsal] .fixture-art{background-position:100% 49%}
+.fixture-meta{padding:6px;min-width:0}
+.fixture-meta p{margin:0;font-size:12px;color:#415677}
+.fixture-meta p:first-child{display:flex;gap:4px 6px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+.fixture-meta p:first-child span{display:block;padding:2px 4px;background:var(--coral);color:var(--navy);font-weight:bold}
+.fixture-meta h2{margin:4px 0;font:900 clamp(15px,3vw,22px)/1.04 Arial,sans-serif;letter-spacing:-.03em}
+.fixture-meta h2 small{font:400 11px Arial,sans-serif;color:#415677}
+@media(max-width:570px){.fixture-page{padding:13px 12px 23px}.fixture-mast{font-size:8.5px}.fixture-page>header{margin:13px 0}.fixture-cards{grid-template-columns:1fr}.fixture-cards article{grid-template-columns:minmax(68px,.33fr) minmax(0,1fr)}}

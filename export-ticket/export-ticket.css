@@ -1,0 +1,41 @@
+.rp-export-page{margin:0;background:#dae5ed;color:#102139;font:15px/1.45 system-ui,sans-serif}
+.rp-export-gym{--navy:#102139;--blue:#174ac7;--orange:#e65334;--paper:#f7fbff;max-width:1040px;margin:auto;padding:clamp(12px,3.2vw,32px);background:var(--paper);border-inline:1px solid #aec0d1}
+.rp-export-gym *,rally-export-ticket *{box-sizing:border-box}
+.rp-export-mast,.rp-export-kicker,.rp-export-intro figcaption,.rp-export-meta{font:800 10px/1.2 ui-monospace,monospace;letter-spacing:.11em}
+.rp-export-mast{display:flex;justify-content:space-between;gap:9px;border-block:2px solid;padding:8px 0}
+.rp-export-mast span:last-child,.rp-export-kicker{color:var(--blue)}
+.rp-export-intro{display:grid;grid-template-columns:1fr minmax(0,.9fr);gap:clamp(11px,3vw,25px);align-items:center;margin:15px 0}
+.rp-export-intro p{margin:0}
+.rp-export-intro p:not(.rp-export-kicker){font-size:13px;max-width:43ch}
+.rp-export-intro h1{font:950 clamp(37px,8.7vw,85px)/.86 system-ui,sans-serif;letter-spacing:-.083em;margin:6px 0 11px}
+.rp-export-intro em{color:var(--blue)}
+.rp-export-intro figure{margin:0;border:2px solid;box-shadow:4px 4px var(--navy);transform:rotate(-.6deg)}
+.rp-export-intro img{display:block;width:100%;height:clamp(79px,16vw,147px);object-fit:cover}
+.rp-export-intro figcaption{border-top:2px solid;padding:5px 8px;font-size:9px}
+rally-export-ticket{--navy:#102139;--blue:#174ac7;--orange:#e65334;--paper:#f7fbff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:6px 13px;padding:clamp(8px,2vw,17px);border:2px solid var(--navy);box-shadow:4px 4px var(--blue);background:#eaf1f8;color:var(--navy);font:14px/1.4 system-ui,sans-serif}
+.rp-export-form,.rp-export-printer{min-width:0}
+.rp-export-form fieldset{min-width:0;margin:0 0 6px;padding:0;border:0}
+.rp-export-form legend{font:900 17px/1.15 system-ui,sans-serif;letter-spacing:-.035em;margin-bottom:4px}
+.rp-export-fixtures div{display:grid;gap:4px}
+.rp-export-form label{display:flex;gap:6px;align-items:center;min-height:44px;font-weight:800;font-size:12px;cursor:pointer}
+.rp-export-fixtures label{border:1px solid #6d87a4;border-left:3px solid #6d87a4;padding:4px 6px;background:var(--paper)}
+.rp-export-fixtures label:has(input:checked){border-left-color:var(--blue);background:#e4edff}
+.rp-export-fixtures input,.rp-export-formats input,.rp-export-notes input{margin:0;accent-color:var(--blue)}
+.rp-export-fixtures label>span{min-width:0;overflow-wrap:anywhere}
+.rp-export-fixtures strong{display:block;color:var(--blue);font:900 11px/1.08 ui-monospace,monospace}
+.rp-export-formats label{display:inline-flex;padding-right:11px}
+.rp-export-notes{margin-top:-6px}
+.rp-export-actions{display:flex;gap:5px;flex-wrap:wrap}
+.rp-export-actions button{min-height:44px;background:white;color:var(--navy);border:1px solid var(--navy);padding:4px 7px;cursor:pointer;font:800 12px/1.2 system-ui,sans-serif}
+.rp-export-actions button[type=submit]{background:var(--blue);color:white}
+.rp-export-actions button:disabled{opacity:.5;cursor:default}
+.rp-export-printer{align-self:start;overflow:hidden;background:#d9e6f5;border:1px solid var(--navy)}
+.rp-export-tear{display:block;height:13px;background:var(--navy);border-bottom:3px solid var(--orange)}
+.rp-export-slip{margin:7px 7px 10px;padding:7px;border:1px solid #6d87a4;background:var(--paper);box-shadow:3px 3px var(--navy)}
+.rp-export-sliphead{border-bottom:1px dashed #8198b4;overflow-wrap:anywhere}
+.rp-export-sliphead h2{margin:0;font:900 21px/1.15 system-ui,sans-serif;letter-spacing:-.042em}
+.rp-export-meta{margin:4px 0;color:var(--blue)}
+.rp-export-slip pre{max-height:230px;min-height:70px;overflow:auto;overscroll-behavior:contain;white-space:pre-wrap;overflow-wrap:anywhere;margin:5px 0 0;font:12px/1.4 ui-monospace,monospace}
+.rp-export-status{grid-column:1/-1;min-height:17px;margin:0;color:var(--blue);font-size:12px;font-weight:800;overflow-wrap:anywhere}
+rally-export-ticket :is(button,input,pre):focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(max-width:550px){.rp-export-intro,rally-export-ticket{grid-template-columns:1fr}.rp-export-intro{gap:8px;margin-block:11px}.rp-export-intro h1{font-size:clamp(34px,10vw,53px)}.rp-export-intro img{height:70px}.rp-export-slip pre{max-height:150px}.rp-export-slip h2{font-size:19px}}

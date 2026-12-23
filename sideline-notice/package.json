@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/rally-sideline-notice",
+  "version": "0.1.0",
+  "description": "Sports-manga local priority notice queue with reversible dismissal",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rally-panel-ui.git"
+  },
+  "files": [
+    "index.html",
+    "sideline-notice.js",
+    "sideline-notice.css",
+    "*.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "exports": {
+    ".": "./sideline-notice.js",
+    "./style.css": "./sideline-notice.css",
+    "./demo": "./index.html"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

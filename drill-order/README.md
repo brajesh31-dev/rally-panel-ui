@@ -1,0 +1,7 @@
+# Drill Order
+
+Reorder a workout using pointer, touch, or keyboard. Grab a handle and drag across other rows. On a keyboard, Space or Enter picks up a drill, arrow keys move it, Space or Enter drops it, and Escape cancels the draft. Home and End go to the top or bottom. Tab leaves the grabbed item without committing. The visible draft moves immediately, but the form retains the confirmed order until drop.
+
+Use the `<rally-drill-order>` markup with a direct ordered list, keyed items and native grip buttons. Import the module and `/style.css`. The form serializes repeated `drills[]` hidden fields in the exact committed order (set `name` to override). Read `order` for a copy. Each committed change emits `rally-drill-order` with `{action,order}`. Cancel restores the draft's prior state, Undo restores the preceding commit, and reset restores the original sequence. The demo does not send or save workout plans.
+
+Genuine row shifts use a single reversible position transition per card, with interruptions starting from the rendered position. Motion is skipped for reduced-motion preferences. The planned npm name is `@brajesh31-dev/rally-drill-order`. Original `drill-circuit.webp` (1600×840) is bundled; see NOTICE. The verifier checks artwork and compares the offline installed package byte for byte. Use `--browser` with Playwright installed or set `PLAYWRIGHT_MODULE` to include end-to-end behavior tests.

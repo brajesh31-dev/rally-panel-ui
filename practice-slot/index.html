@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Practice Slot · Rally Panel</title><link rel="stylesheet" href="./practice-slot.css"></head>
+<body class="rp-slot-page"><main class="rp-slot-gym">
+  <header class="rp-slot-mast"><span>RALLY PANEL / SCHEDULING</span><span>DRILL 010</span></header>
+  <div class="rp-slot-intro"><header><p class="rp-slot-kicker">THE TRAINING SIGNUP RACK</p><h1>Practice <em>Slot.</em></h1><p>Choose an open practice time and inspect the local form value. This demo does not reserve a court.</p></header>
+  <figure><img src="./court-signup-rack.webp" width="1440" height="600" alt="" decoding="async"><figcaption>FIG. 10 / THE COURTSIDE RACK</figcaption></figure></div>
+  <form id="practice-slot-form">
+    <rally-practice-slot name="practiceSlot"></rally-practice-slot>
+    <div class="rp-slot-tools"><button type="submit">Preview practice choice</button><button type="reset">Reset choice</button></div>
+    <output class="rp-slot-output" aria-live="polite"><strong>FORM VALUE</strong> <span>No preview yet.</span></output>
+  </form>
+</main>
+<script type="module">
+  import "./practice-slot.js";
+  const form=document.querySelector("#practice-slot-form");
+  const out=form.querySelector(".rp-slot-output span");
+  form.querySelector("rally-practice-slot").configure([
+    {id:"court-a-0830",label:"08:30",court:"Court A",capacity:8,used:2},
+    {id:"court-a-0930",label:"09:30",court:"Court A",capacity:8,used:8},
+    {id:"court-b-1030",label:"10:30",court:"Court B",capacity:6,used:5},
+    {id:"court-b-1130",label:"11:30",court:"Court B",capacity:6,used:0,closed:true},
+    {id:"court-a-1230",label:"12:30",court:"Court A",capacity:8,used:4}
+  ],"court-a-0830");
+  form.addEventListener("submit",event=>{event.preventDefault();out.textContent=new FormData(form).get("practiceSlot") ?? "No slot selected.";});
+  form.addEventListener("reset",()=>{out.textContent="No preview yet.";});
+</script>
+</body></html>

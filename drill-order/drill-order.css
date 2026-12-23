@@ -1,0 +1,38 @@
+.drill-demo{margin:0;background:#f6f8fb;color:#11233d;color-scheme:light}
+.drill-page{box-sizing:border-box;max-width:1000px;margin:auto;padding:clamp(11px,3.1vw,28px);font-family:system-ui,sans-serif}
+.drill-page *{box-sizing:border-box}
+.drill-mast{display:flex;justify-content:space-between;gap:10px;border-top:3px solid #11233d;border-bottom:1px solid #11233d;padding:8px 0;margin-bottom:10px;font:850 clamp(9px,1.25vw,12px)/1.4 ui-monospace,monospace;letter-spacing:.08em}
+.drill-title{display:grid;grid-template-columns:minmax(0,1fr) minmax(145px,220px);gap:8px;align-items:end;margin-bottom:10px}
+.drill-title h1{margin:3px 0 0;font:950 italic clamp(38px,7.3vw,76px)/.87 system-ui,sans-serif;letter-spacing:-.082em;text-transform:uppercase}
+.drill-title h1 em{color:#1d55d7;font-style:inherit}
+.drill-title div p{margin:0;font:850 10px/1.35 ui-monospace,monospace;letter-spacing:.08em;color:#1b4bc8}
+.drill-title>p{margin:0;font:750 12px/1.4 system-ui,sans-serif}
+.drill-stage{display:grid;grid-template-columns:minmax(225px,.88fr) minmax(0,1.12fr);gap:11px;align-items:start}
+.drill-art{position:relative;margin:0;border:2px solid #11233d;box-shadow:4px 4px #1d55d7;background:#eaf0ff}
+.drill-art img{display:block;width:100%;height:clamp(218px,35vw,345px);object-fit:cover;object-position:center}
+.drill-art figcaption{position:absolute;bottom:0;left:0;padding:6px 7px;background:#11233d;color:#fff;font:850 10px/1 ui-monospace,monospace;letter-spacing:.07em}
+.drill-form{margin:0;min-width:0}
+rally-drill-order{--dr-ink:#11233d;--dr-paper:#f9fbff;--dr-blue:#1d55d7;--dr-coral:#fe6347;display:block;background:var(--dr-paper);color:var(--dr-ink);border:2px solid;box-shadow:4px 4px var(--dr-blue)}
+rally-drill-order *{box-sizing:border-box}
+.drill-header{display:flex;justify-content:space-between;align-items:center;gap:6px;margin:0;padding:6px 8px;background:var(--dr-ink);color:var(--dr-paper);font:850 12px/1.3 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase}
+.drill-header h2{font:inherit;margin:0}
+.drill-header b{color:var(--dr-ink);background:#dce6ff;padding:2px 4px;font-size:10px}
+[data-drill-list]{display:block;position:relative;list-style:none;margin:0;padding:0}
+[data-drill-item]{position:relative;display:grid;grid-template-columns:31px minmax(0,1fr) auto;gap:6px;align-items:center;min-height:54px;padding:6px 7px;border-bottom:1px solid #a5b3ce;background:var(--dr-paper)}
+[data-drill-active]{z-index:2;background:#e5edff;box-shadow:inset 0 0 0 2px var(--dr-blue)}
+.drill-number{width:28px;height:28px;display:grid;place-items:center;background:#dce6ff;color:var(--dr-blue);border:1px solid #667fae;font:950 12px/1 ui-monospace,monospace}
+[data-drill-active] .drill-number{background:var(--dr-coral);color:var(--dr-ink)}
+[data-drill-name]{display:block;font:850 13px/1.25 system-ui,sans-serif}
+[data-drill-item] small{display:block;color:#365278;font:700 10px/1.3 system-ui,sans-serif}
+[data-drill-handle],.drill-tools button{min-height:40px;padding:4px 6px;border:1px solid var(--dr-ink);background:#fff;color:var(--dr-ink);font:800 11px/1.2 system-ui,sans-serif;cursor:pointer}
+[data-drill-handle]{touch-action:none;user-select:none;cursor:grab}
+[data-drill-handle][aria-pressed=true]{cursor:grabbing;background:#e1eaff}
+[data-drill-handle] span{font-size:17px;line-height:1;vertical-align:middle;color:#1d55d7}
+.drill-tools button:disabled,.drill-tools [aria-disabled=true]{opacity:.55;cursor:default}
+rally-drill-order :focus-visible{outline:2px solid var(--dr-blue);outline-offset:1px}
+.drill-instructions,.drill-status,.drill-note{margin:0;padding:6px 7px 0;font:800 10px/1.4 ui-monospace,monospace;color:#294b82}
+.drill-status{min-height:17px;padding:0 7px 7px}
+.drill-note{padding:9px 0 0}
+.drill-tools{display:flex;flex-wrap:wrap;gap:4px;padding:6px 7px}
+.drill-tools button{min-height:35px;touch-action:manipulation}
+@media(max-width:665px){.drill-stage,.drill-title{grid-template-columns:1fr;gap:6px}.drill-title>p{font-size:11px}.drill-art img{height:clamp(108px,34vw,175px)}[data-drill-item]{min-height:50px}}

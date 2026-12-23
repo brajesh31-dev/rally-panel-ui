@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Match Review · Rally Panel UI</title><link rel="stylesheet" href="match-review.css"><script type="module" src="match-review.js"></script></head>
+<body class="match-demo"><main class="match-sheet">
+<header><p><span>RALLY PANEL / SCORER’S DESK</span><span>FIELD NOTE / 19</span></p><h1>Before <em>tip-off.</em></h1></header>
+<figure class="match-art"><img src="match-report-fold.webp" width="1440" height="480" alt="A scorekeeper folds a white match report beside a cobalt clipboard."><figcaption>FIG. 19 / THE REPORT FOLD</figcaption></figure>
+<rally-match-review>
+  <ol class="match-steps" aria-label="Registration progress"><li data-step="entry" aria-current="step">01 / Details</li><li data-step="review">02 / Review</li><li data-step="confirmed">03 / Local proof</li></ol>
+  <form data-entry class="match-stage" aria-labelledby="match-entry-head">
+    <h2 id="match-entry-head" tabindex="-1">Practice registration</h2>
+    <div class="match-fields">
+      <label>Team name <input name="team" required maxlength="45" autocomplete="off" placeholder="Example: Harbor Five"></label>
+      <label>Division <select name="division" required><option value="">Choose division</option><option value="community">Community</option><option value="open">Open</option><option value="masters">Masters</option></select></label>
+      <label>Players in lineup <input name="players" type="number" required min="4" max="12" step="1" inputmode="numeric" aria-describedby="match-players-help"><small id="match-players-help">Whole number from 4 to 12.</small></label>
+      <label>Practice slot <select name="slot" required><option value="">Choose time</option><option value="sat-09">Saturday 09:00</option><option value="sat-14">Saturday 14:00</option><option value="sun-11">Sunday 11:00</option></select></label>
+    </div>
+    <p class="match-error" data-error role="status" hidden></p>
+    <div class="match-actions"><button type="submit">Review registration</button><button type="reset">Clear form</button></div>
+  </form>
+  <section data-review class="match-stage" aria-labelledby="match-review-head" hidden>
+    <h2 id="match-review-head" tabindex="-1">Review the lineup</h2>
+    <dl class="match-summary"><div><dt>Team</dt><dd data-summary="team"></dd></div><div><dt>Division</dt><dd data-summary="division"></dd></div><div><dt>Players</dt><dd data-summary="players"></dd></div><div><dt>Practice slot</dt><dd data-summary="slot"></dd></div></dl>
+    <p>This is a practice record. Confirming creates a proof on this page only, not a booking.</p>
+    <div class="match-actions"><button type="button" data-confirm>Confirm local proof</button><button type="button" data-edit>Edit details</button><button type="button" data-cancel>Cancel registration</button></div>
+  </section>
+  <section data-confirmed class="match-stage" aria-labelledby="match-done-head" hidden>
+    <h2 id="match-done-head" tabindex="-1">Local proof confirmed</h2>
+    <p data-proof></p>
+    <p>No registration was sent. This proof disappears when you leave the page.</p>
+    <div class="match-actions"><button type="button" data-restart>Start over</button></div>
+  </section>
+  <p class="match-status" data-status role="status">Practice only. Nothing is sent or stored.</p>
+</rally-match-review>
+</main></body></html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Final Whistle · Rally Panel UI</title><link rel="stylesheet" href="final-whistle.css"><script type="module" src="final-whistle.js"></script></head>
+<body class="whistle-demo"><main class="whistle-sheet">
+<header><p><span>RALLY PANEL / TEAM DESK</span><span>FIELD NOTE / 14</span></p><h1>After the <em>whistle.</em></h1></header>
+<figure class="whistle-art"><img src="final-whistle.webp" width="1440" height="480" alt="A referee’s whistle and coral lanyard rest over a closed cobalt match folder."><figcaption>FIG. 14 / FINAL CALL</figcaption></figure>
+<rally-final-whistle>
+  <label for="fixture">Saved lineup</label>
+  <select id="fixture" data-fixture>
+    <option value="north" data-detail="Court 1 · Saturday 17:30">North Hall scrimmage</option>
+    <option value="east" data-detail="Court 2 · Sunday 09:00">East Court warmup</option>
+    <option value="south" data-detail="Court 3 · Sunday 12:30">South Seats drill</option>
+  </select>
+  <div class="whistle-card" data-card>
+    <div class="whistle-flap" aria-hidden="true">LINEUP CARD</div>
+    <p data-name>North Hall scrimmage</p><small data-detail>Court 1 · Saturday 17:30</small>
+  </div>
+  <div class="whistle-actions"><button type="button" data-review>Review removal</button><button type="button" data-undo aria-disabled="true">Undo removal</button></div>
+  <p class="whistle-status" data-status role="status">Practice lineups only. Nothing is saved or sent.</p>
+  <dialog data-dialog aria-labelledby="call-title" aria-describedby="call-detail">
+    <div class="whistle-confirm">
+      <p class="whistle-dialog-strip">FINAL CALL / LOCAL LINEUP</p>
+      <div class="whistle-dialog-body">
+        <h2 id="call-title">Remove this lineup?</h2>
+        <p id="call-detail"><strong data-confirm-name></strong> will disappear from this practice dropdown. This does not cancel a fixture or notify anyone. You can undo the removal.</p>
+        <div class="whistle-actions"><button type="button" data-cancel autofocus>Keep lineup</button><button type="button" data-confirm>Remove lineup</button></div>
+      </div>
+    </div>
+  </dialog>
+</rally-final-whistle>
+</main></body></html>

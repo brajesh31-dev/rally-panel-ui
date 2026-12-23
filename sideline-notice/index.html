@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sideline Notice · Rally Panel UI</title><link rel="stylesheet" href="sideline-notice.css"><script type="module" src="sideline-notice.js"></script></head>
+<body class="side-demo">
+<main class="side-sheet">
+  <header><p><span>RALLY PANEL / BENCH OPS</span><span>FIELD NOTE / 09</span></p><h1>From the <em>sideline.</em></h1></header>
+  <figure class="side-art"><img src="coach-clipboard.webp" width="1440" height="480" alt="An orange pencil and clipped substitution note on a cobalt basketball court diagram."><figcaption>FIG. 09 / THE COACH’S BOARD</figcaption></figure>
+  <rally-sideline-notice>
+    <div class="side-top"><div><h2>Notice queue</h2><p>Urgent notices appear first. Equal priorities keep their arrival order.</p></div><button type="button" data-undo aria-disabled="true">Undo dismissal</button></div>
+    <ul class="side-queue" data-queue aria-label="Queued sideline notices">
+      <li data-id="court" data-priority="urgent"><span data-band aria-hidden="true">01</span><div><strong>Court check</strong><p>A loose floor panel needs attention before tip-off.</p></div><button type="button" data-dismiss>Dismiss</button></li>
+      <li data-id="lineup" data-priority="standard"><span data-band aria-hidden="true">02</span><div><strong>Lineup card</strong><p>Bring the signed roster to the scorer’s table.</p></div><button type="button" data-dismiss>Dismiss</button></li>
+      <li data-id="water" data-priority="standard"><span data-band aria-hidden="true">03</span><div><strong>Water station</strong><p>Pickup is behind the home bench during warmups.</p></div><button type="button" data-dismiss>Dismiss</button></li>
+    </ul>
+    <p data-empty hidden>The board is clear.</p>
+    <p class="side-status" data-status role="status">3 notices queued. Nothing leaves this page.</p>
+    <form class="side-form" data-add>
+      <label>New notice <input name="title" type="text" required maxlength="48" placeholder="Example: Spare ball"></label>
+      <label>Priority <select name="priority"><option value="standard">Standard</option><option value="urgent">Urgent</option></select></label>
+      <button type="submit">Pin notice</button>
+    </form>
+  </rally-sideline-notice>
+</main>
+</body></html>

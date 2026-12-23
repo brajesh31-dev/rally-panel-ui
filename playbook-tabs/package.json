@@ -1,0 +1,34 @@
+{
+  "name": "@brajesh31-dev/rally-playbook-tabs",
+  "version": "0.1.0",
+  "description": "Responsive accessible playbook navigation with actual panels",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/rally-panel-ui.git",
+    "directory": "playbook-tabs"
+  },
+  "files": [
+    "index.html",
+    "playbook-tabs.js",
+    "playbook-tabs.css",
+    "folded-scouting-sheets.webp",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "verify.cjs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./playbook-tabs.js",
+    "./style.css": "./playbook-tabs.css",
+    "./demo": "./index.html"
+  },
+  "scripts": {
+    "test": "node verify.cjs"
+  }
+}

@@ -1,0 +1,7 @@
+# Budget Bench
+
+Split a finite pool of integer points among several categories. Each increment consumes an unallocated point; each decrement returns a point. The sum of all categories plus the unallocated balance always equals the original total. This is a local allocation drill, not a payment or finance tool.
+
+Import the module and `/style.css`; follow the demo’s `<rally-budget-bench total="12">` markup. Supply unique `[data-bench-bin]` keys, initial nonnegative `data-start` amounts, one reserve lane, named hidden values, and native increment/decrement buttons. The total supports 1–24 points. `allocation` returns a copy of all counts. The `rally-budget` event reports the `action`, `allocation`, and `total` for a real change. The form contains exact integer values, including unallocated points. Undo rolls back the latest move (up to 32 moves), and reset restores the starting allotments. A blocked action does not change values, emit an event, or steal focus.
+
+The visible discs are individual real points. Each disc moves between its source and destination lanes, and a rapid undo starts from its rendered position. Reduced motion steps immediately. The planned npm name is `@brajesh31-dev/rally-budget-bench`. Original `equipment-tray.webp` (1600×840) is bundled; see NOTICE. The default verifier checks the artwork and compares the offline installed package byte for byte. Pass `--browser` with Playwright installed or set `PLAYWRIGHT_MODULE` for end-to-end behavior tests.

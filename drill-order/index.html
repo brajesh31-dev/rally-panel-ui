@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Drill Order | Rally Panel</title><link rel="stylesheet" href="drill-order.css"><script type="module" src="drill-order.js"></script></head>
+<body class="drill-demo"><main class="drill-page">
+<header class="drill-mast"><span>RALLY PANEL / PRACTICE FLOOR</span><span>16 · REORDER CONTROL</span></header>
+<div class="drill-title"><div><p>TRAINING CIRCUIT / SESSION 16</p><h1>Run the <em>drills.</em></h1></div><p>Drag a grip to reorder the warmup. The form changes only when you drop the drill.</p></div>
+<div class="drill-stage">
+<figure class="drill-art"><img src="drill-circuit.webp" alt="Two volleyball trainees run an agility circuit beside a row of colored marker cones" width="1600" height="840"><figcaption>PRACTICE FLOOR / CONE CIRCUIT</figcaption></figure>
+<form class="drill-form">
+<rally-drill-order>
+<div class="drill-header"><h2>Warmup circuit</h2><b>4 DRILLS</b></div>
+<ol data-drill-list aria-label="Workout drill order" aria-describedby="drill-instructions">
+<li data-drill-item="footwork"><span class="drill-number" data-drill-number aria-hidden="true">01</span><div><strong data-drill-name>Fast feet</strong><small>Quick steps between markers.</small></div><button type="button" data-drill-handle aria-pressed="false" disabled aria-label="Reorder Fast feet"><span aria-hidden="true">⠿</span> Grip</button></li>
+<li data-drill-item="passing"><span class="drill-number" data-drill-number aria-hidden="true">02</span><div><strong data-drill-name>Platform pass</strong><small>Track the ball to a partner.</small></div><button type="button" data-drill-handle aria-pressed="false" disabled aria-label="Reorder Platform pass"><span aria-hidden="true">⠿</span> Grip</button></li>
+<li data-drill-item="serve"><span class="drill-number" data-drill-number aria-hidden="true">03</span><div><strong data-drill-name>Target serve</strong><small>Aim for the far corner.</small></div><button type="button" data-drill-handle aria-pressed="false" disabled aria-label="Reorder Target serve"><span aria-hidden="true">⠿</span> Grip</button></li>
+<li data-drill-item="cooldown"><span class="drill-number" data-drill-number aria-hidden="true">04</span><div><strong data-drill-name>Cool down</strong><small>Walk the baseline and stretch.</small></div><button type="button" data-drill-handle aria-pressed="false" disabled aria-label="Reorder Cool down"><span aria-hidden="true">⠿</span> Grip</button></li>
+</ol>
+<p class="drill-instructions" id="drill-instructions">Keyboard: Space to pick up, ↑/↓ to move, Space to drop, or Escape to cancel.</p>
+<div class="drill-tools"><button type="button" data-drill-cancel disabled>Cancel move</button><button type="button" data-drill-undo disabled>Undo reorder</button><button type="reset">Reset order</button></div>
+<p data-drill-status class="drill-status" role="status">Original order confirmed.</p>
+<div data-drill-values></div>
+</rally-drill-order>
+</form></div><p class="drill-note">LOCAL DRILL / This demo does not send or save workouts.</p>
+</main></body></html>

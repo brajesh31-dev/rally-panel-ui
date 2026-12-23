@@ -1,0 +1,13 @@
+{
+  "name":"@brajesh31-dev/rally-budget-bench",
+  "version":"0.1.0",
+  "description":"Sports-manga finite allocation control with conserved points, unallocated balance and undo",
+  "type":"module",
+  "license":"MIT",
+  "author":"Brajesh Kumar",
+  "repository":{"type":"git","url":"git+https://github.com/brajesh31-dev/rally-panel-ui.git","directory":"budget-bench"},
+  "files":["index.html","budget-bench.js","budget-bench.css","equipment-tray.webp","README.md","LICENSE","NOTICE.md","verify.cjs"],
+  "exports":{".":"./budget-bench.js","./style.css":"./budget-bench.css","./demo":"./index.html"},
+  "scripts":{"test":"node verify.cjs"},
+  "publishConfig":{"access":"public"}
+}

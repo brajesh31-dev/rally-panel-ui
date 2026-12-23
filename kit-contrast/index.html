@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kit Contrast • Rally Panel UI</title>
+<link rel="stylesheet" href="./kit-contrast.css">
+<script type="module" src="./kit-contrast.js"></script>
+</head><body class="kc-demo">
+<main class="kc-page">
+ <header class="kc-mast"><span>RALLY PANEL UI</span><span>07 / EQUIPMENT PROOF</span></header>
+ <div class="kc-heading"><div><p>THE LETTERING STATION</p><h1>Kit <em>Contrast.</em></h1><span>Check the number ink against the jersey color.</span></div>
+ <figure><img src="./kit-number-proof.webp" width="1080" height="450" alt="Sports manga sketch of hanging jerseys and a screen-print ink roll."></figure></div>
+ <section data-kit-contrast class="kc-main" aria-label="Jersey text contrast checker">
+  <figure class="kc-proof">
+   <div class="kc-frame"><div data-jersey class="kc-jersey"><b data-number>27</b></div></div>
+   <figcaption>NUMBER PROOF / SOLID sRGB COLORS</figcaption>
+  </figure>
+  <div class="kc-controls">
+   <form>
+    <fieldset>
+     <legend>Ink and fabric</legend>
+     <label>Number ink <input name="ink" type="color" value="#ffffff"><code data-ink>#FFFFFF</code></label>
+     <label>Jersey fabric <input name="fabric" type="color" value="#1d55d7"><code data-fabric>#1D55D7</code></label>
+    </fieldset>
+    <div class="kc-buttons"><button type="button" data-swap>Swap colors</button><button type="reset">Reset colors</button></div>
+   </form>
+   <div class="kc-readout">
+    <strong data-ratio></strong>
+    <dl><div><dt>Normal text AA · 4.5:1</dt><dd data-normal></dd></div><div><dt>Large text AA · 3:1</dt><dd data-large></dd></div></dl>
+   </div>
+   <p class="kc-live" role="status" data-status></p>
+  </div>
+ </section>
+ <footer>WCAG TEXT CONTRAST ESTIMATE / SOLID COLORS ONLY</footer>
+</main></body></html>

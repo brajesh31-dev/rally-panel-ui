@@ -1,0 +1,43 @@
+rally-final-whistle{display:block;color:#11233d;--whistle-navy:#11233d;--whistle-blue:#1d55d7;--whistle-orange:#fe6347;--whistle-paper:#f6f8fb;background:var(--whistle-paper);border:2px solid;box-shadow:4px 4px #11233d;padding:8px 10px}
+rally-final-whistle label{display:block;font:850 12px/1.1 system-ui,sans-serif;margin-bottom:5px}
+rally-final-whistle select,rally-final-whistle button{border:1px solid #29406a;border-radius:0;min-height:44px;color:#11233d;background:#fff;font:800 12px/1.15 system-ui,sans-serif;padding:5px 8px}
+rally-final-whistle select{max-width:100%;min-width:0}
+rally-final-whistle button{cursor:pointer}
+rally-final-whistle button:hover:not([aria-disabled=true]):not(:disabled){background:#e4eeff}
+rally-final-whistle :is(button,select):focus-visible{outline:3px solid #1d55d7;outline-offset:2px}
+rally-final-whistle button[aria-disabled=true],rally-final-whistle button:disabled{background:#ebf1fa;color:#516787;cursor:not-allowed}
+.whistle-card{margin:7px 0;position:relative;min-height:74px;border:1px solid #253f73;border-left:5px solid #fe6347;background:linear-gradient(110deg,#eaf2ff,#f6faff);padding:7px 9px;overflow:hidden;isolation:isolate;perspective:500px}
+.whistle-card p{margin:3px 0;font:950 20px/1.05 system-ui,sans-serif;letter-spacing:-.045em;overflow-wrap:anywhere}
+.whistle-card small{color:#375281;font:750 11px/1.2 system-ui,sans-serif}
+.whistle-flap{position:absolute;inset:0;display:grid;place-items:center;z-index:2;pointer-events:none;background:#1d55d7;color:#fff;transform:rotateX(-100deg);transform-origin:50% 0;opacity:0;font:850 12px ui-monospace,monospace;letter-spacing:.13em;border-bottom:4px solid #fe6347}
+.whistle-card[data-action=fold] .whistle-flap{animation:whistle-fold .32s ease both}
+.whistle-card[data-action=open] .whistle-flap{animation:whistle-open .31s cubic-bezier(.16,.67,.21,1) both}
+.whistle-actions{display:flex;justify-content:flex-start;flex-wrap:wrap;gap:6px}
+.whistle-actions button[data-review]{background:#1d55d7;color:#fff}
+.whistle-actions button[data-review]:not(:disabled):hover{background:#1643ae}
+.whistle-actions button[data-review]:disabled{background:#ebf1fa;color:#516787}
+.whistle-status{margin:7px 0 0;color:#284da8;font:800 12px/1.3 system-ui,sans-serif}
+rally-final-whistle dialog{width:min(400px,calc(100% - 18px));max-height:calc(100% - 18px);padding:0;border:2px solid #11233d;background:#f6faff;color:#11233d;box-shadow:6px 6px #11233d}
+rally-final-whistle dialog::backdrop{background:#14294caa}
+.whistle-confirm{overflow:hidden}
+dialog[open] .whistle-confirm{animation:whistle-dialog .22s cubic-bezier(.16,.7,.26,1) both}
+.whistle-dialog-strip{font:900 10px/1.2 ui-monospace,monospace;letter-spacing:.1em;color:#fff;background:#1d55d7;border-left:5px solid #fe6347;margin:0;padding:7px 8px}
+.whistle-dialog-body{padding:11px}
+.whistle-dialog-body h2{font:950 26px/1 system-ui,sans-serif;letter-spacing:-.06em;margin:0 0 6px}
+.whistle-dialog-body p{font:13px/1.4 system-ui,sans-serif;margin:0 0 9px}
+.whistle-dialog-body [data-confirm]{background:#a83b2d;color:#fff}
+.whistle-dialog-body [data-confirm]:hover{background:#873024}
+.whistle-demo,.whistle-demo *{box-sizing:border-box}
+.whistle-demo{margin:0;padding:clamp(7px,3vw,20px);background:#ebf3ff;color:#11233d;font-family:system-ui,sans-serif}
+.whistle-sheet{max-width:875px;margin:auto}
+.whistle-sheet header p{display:flex;justify-content:space-between;gap:6px;border-bottom:3px solid;margin:0;padding-bottom:5px;font:850 9px/1.25 ui-monospace,monospace;letter-spacing:.07em}
+.whistle-sheet header p span:last-child{color:#1d55d7}
+.whistle-sheet h1{margin:8px 0 10px;font:950 clamp(39px,8vw,75px)/.89 system-ui,sans-serif;letter-spacing:-.085em}
+.whistle-sheet h1 em{color:#1d55d7;font-style:italic}
+.whistle-art{margin:0 0 7px;position:relative;border:2px solid #11233d;background:#d1e2ff}
+.whistle-art img{display:block;width:100%;height:clamp(95px,24vw,203px);object-fit:cover;object-position:center}
+.whistle-art figcaption{position:absolute;top:5px;left:5px;background:#1d55d7;color:#fff;border-left:4px solid #fe6347;padding:5px 6px;font:850 9px ui-monospace,monospace}
+@keyframes whistle-dialog{from{opacity:.66;transform:translateY(5px)}to{opacity:1;transform:none}}
+@keyframes whistle-fold{0%{opacity:1;transform:rotateX(-100deg)}46%{opacity:1;transform:rotateX(0)}100%{opacity:0;transform:rotateX(-100deg)}}
+@keyframes whistle-open{0%{opacity:1;transform:rotateX(0)}100%{opacity:0;transform:rotateX(-100deg)}}
+@media(prefers-reduced-motion:reduce){dialog[open] .whistle-confirm,.whistle-card[data-action] .whistle-flap{animation:none}}

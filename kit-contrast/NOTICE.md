@@ -1,0 +1,1 @@
+Kit Contrast code and sample copy are licensed under MIT. Kit Number Proof (`kit-number-proof.webp`, 1080×450, 168,060 bytes) is original OpenAI ImageGen sports-manga artwork made for this component. No borrowed imagery, logos, franchise characters, audio or CDN dependencies are included.

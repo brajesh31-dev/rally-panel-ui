@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fastbreak Nav · Rally Panel UI</title><link rel="stylesheet" href="fastbreak-nav.css"><script type="module" src="fastbreak-nav.js"></script></head>
+<body class="fast-demo">
+<div class="fast-sheet">
+  <rally-fastbreak-nav>
+    <header class="fast-header">
+      <p class="fast-brand"><i aria-hidden="true"></i> Rally Hall <small>FIELD HOUSE / 04</small></p>
+      <button type="button" data-toggle aria-expanded="false" aria-controls="hall-menu"><span data-toggle-label>Menu</span><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><path d="M2 6h14M2 12h14" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    </header>
+    <div class="fast-fold" id="hall-menu" data-fold>
+      <nav aria-label="Rally Hall" class="fast-links">
+        <a href="#court" aria-current="location">Court<span>01</span></a>
+        <a href="#schedule">Schedule<span>02</span></a>
+        <a href="#tickets">Tickets<span>03</span></a>
+        <a href="#entry">Entry<span>04</span></a>
+      </nav>
+    </div>
+  </rally-fastbreak-nav>
+  <main>
+    <section id="court" tabindex="-1"><p class="fast-tag">01 / THE COURT</p><h1>Under the <em>lights.</em></h1>
+      <figure class="fast-art"><img src="stadium-concourse.webp" width="1440" height="480" alt="Fans in a manga stadium concourse pass a cobalt sign on the way to a bright indoor court."><figcaption>RALLY HALL / TUNNEL 04</figcaption></figure>
+      <p>Rally Hall is the fictional home court in this demo. Explore the schedule, seating, and entrance directions.</p>
+    </section>
+    <section id="schedule" tabindex="-1"><p class="fast-tag">02 / TIP-OFFS</p><h2>Game schedule</h2><p>Friday warmups begin at 18:15, with the opening game at 19:00. Saturday’s public scrimmage begins at 12:30.</p></section>
+    <section id="tickets" tabindex="-1"><p class="fast-tag">03 / THE STANDS</p><h2>Ticket guide</h2><p>Lower bowl seating is closest to the court. Upper bowl seating gives a full view of the floor. No ticket can be purchased in this demo.</p></section>
+    <section id="entry" tabindex="-1"><p class="fast-tag">04 / WAYFINDING</p><h2>Find your gate</h2><p>Use the west doors for the main concourse. The north ramp offers step-free entry.</p></section>
+  </main>
+</div>
+</body></html>

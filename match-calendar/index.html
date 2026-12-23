@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Match Calendar · Rally Panel</title>
+<link rel="stylesheet" href="./match-calendar.css"><script type="module" src="./match-calendar.js"></script></head>
+<body class="matchcal-demo"><main class="matchcal-page">
+<div class="matchcal-mast"><span>RALLY PANEL / 13</span><span>FIXTURE DESK • DATE GRID</span></div>
+<header><p>CLUB HANDBOOK / SPRING FIXTURES</p><h1>Pick a <i>match day.</i></h1><p>Browse the sample spring calendar. A selected date is just a local draft, not a booking.</p></header>
+<rally-match-calendar>
+<form>
+ <input type="hidden" name="matchDate" data-date>
+ <div class="matchcal-desk">
+  <figure><img src="./calendar-sideline.webp" width="1024" height="1536" alt=""><figcaption>01 / THE CLUB FIXTURE BOARD</figcaption></figure>
+  <section class="matchcal-board" aria-labelledby="matchcal-month">
+   <div class="matchcal-head"><button type="button" data-prev aria-label="Previous month">‹</button><h2 id="matchcal-month" data-month>April 2027</h2><button type="button" data-next aria-label="Next month">›</button></div>
+   <div class="matchcal-leaf">
+    <table role="grid" aria-labelledby="matchcal-month" aria-describedby="matchcal-guide">
+     <thead><tr><th scope="col" aria-label="Monday">Mo</th><th scope="col" aria-label="Tuesday">Tu</th><th scope="col" aria-label="Wednesday">We</th><th scope="col" aria-label="Thursday">Th</th><th scope="col" aria-label="Friday">Fr</th><th scope="col" aria-label="Saturday">Sa</th><th scope="col" aria-label="Sunday">Su</th></tr></thead><tbody></tbody>
+    </table>
+   </div>
+   <div class="matchcal-key" aria-label="Date key"><span><i></i>Available</span><span><i></i>Blackout</span><span><i></i>Selected</span></div>
+  </section>
+ </div>
+ <p id="matchcal-guide">Sundays and marked blackout dates cannot be selected. Use arrows, Home, End or Page Up/Down on a date.</p>
+ <div class="matchcal-bottom"><p data-status role="status">No date selected.</p><button type="reset">Reset date</button></div>
+</form>
+</rally-match-calendar>
+</main></body></html>

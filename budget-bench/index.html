@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Budget Bench | Rally Panel</title><link rel="stylesheet" href="budget-bench.css"><script type="module" src="budget-bench.js"></script></head>
+<body class="budget-demo"><main class="budget-page">
+<header class="budget-mast"><span>RALLY PANEL / TEAM OPERATIONS</span><span>11 · FINITE ALLOCATION</span></header>
+<div class="budget-title"><div><p>MATCH DAY / RESOURCE DRILL 11</p><h1>Budget <em>bench.</em></h1></div><p>Split a fixed pool of match-day points. Return one to the bench before reassigning it when the pool is empty.</p></div>
+<div class="budget-stage">
+<figure class="budget-art"><img src="equipment-tray.webp" alt="A team attendant slides a roll of athletic tape into one of three cobalt equipment trays" width="1600" height="840"><figcaption>EQUIPMENT BENCH / COURT 02</figcaption></figure>
+<form class="budget-form">
+<rally-budget-bench total="12">
+<div class="budget-header"><h2>Allocation drill</h2><b data-bench-total>12 POINTS</b></div>
+<div class="budget-lane" data-bench-bin="court" data-label="Court setup" data-start="4">
+<span class="budget-name">Court setup</span><span class="budget-token-rail" data-bench-tokens aria-hidden="true"></span>
+<div class="budget-adjust"><button type="button" data-bench-step="-1" aria-label="Remove point from Court setup" disabled>−</button><b data-bench-count>4</b><button type="button" data-bench-step="1" aria-label="Add point to Court setup" disabled>+</button></div><input type="hidden" name="points[court]" data-bench-value value="4"></div>
+<div class="budget-lane" data-bench-bin="travel" data-label="Team travel" data-start="3">
+<span class="budget-name">Team travel</span><span class="budget-token-rail" data-bench-tokens aria-hidden="true"></span>
+<div class="budget-adjust"><button type="button" data-bench-step="-1" aria-label="Remove point from Team travel" disabled>−</button><b data-bench-count>3</b><button type="button" data-bench-step="1" aria-label="Add point to Team travel" disabled>+</button></div><input type="hidden" name="points[travel]" data-bench-value value="3"></div>
+<div class="budget-lane" data-bench-bin="recovery" data-label="Recovery" data-start="2">
+<span class="budget-name">Recovery</span><span class="budget-token-rail" data-bench-tokens aria-hidden="true"></span>
+<div class="budget-adjust"><button type="button" data-bench-step="-1" aria-label="Remove point from Recovery" disabled>−</button><b data-bench-count>2</b><button type="button" data-bench-step="1" aria-label="Add point to Recovery" disabled>+</button></div><input type="hidden" name="points[recovery]" data-bench-value value="2"></div>
+<div class="budget-lane budget-reserve" data-bench-reserve>
+<span class="budget-name">Unallocated</span><span class="budget-token-rail" data-bench-tokens aria-hidden="true"></span>
+<b class="budget-balance" data-bench-count>3</b><input type="hidden" name="points[unallocated]" data-bench-value value="3"></div>
+<div class="budget-tools"><button type="button" data-bench-undo disabled>Undo last move</button><button type="reset">Reset points</button></div>
+<p class="budget-status" data-bench-status role="status">3 of 12 points unallocated.</p>
+</rally-budget-bench>
+</form>
+</div>
+<p class="budget-note">LOCAL DRILL / No funds are transferred or payments made.</p>
+</main></body></html>
