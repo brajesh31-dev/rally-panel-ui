@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Timeout Clock · Rally Panel</title>
+<link rel="stylesheet" href="./timeout-clock.css"><script type="module" src="./timeout-clock.js"></script></head>
+<body class="timeout-demo"><main class="timeout-page">
+<div class="timeout-mast"><span>RALLY PANEL / 18</span><span>REFEREE DESK • COUNTDOWN</span></div>
+<header><p>COURT CONTROL / TIMEOUT</p><h1>Hold the <i>clock.</i></h1><p>A local stopwatch for a short break. Pausing stops elapsed time. Silent unless you turn on the completion chime.</p></header>
+<rally-timeout-clock>
+<form>
+ <div class="timeout-desk">
+  <figure><img src="./sideline-stopwatch.webp" width="1024" height="1536" alt=""><figcaption>01 / REFEREE STOPWATCH</figcaption></figure>
+  <section class="timeout-board" aria-label="Timeout countdown">
+   <label for="timeout-seconds">Duration in seconds</label>
+   <input id="timeout-seconds" name="duration" type="number" min="5" max="120" step="1" value="30" required aria-describedby="timeout-help">
+   <p id="timeout-help">Choose a whole number from 5 to 120. Reset before changing a running block.</p>
+   <div class="timeout-clockface">
+    <span data-state>READY</span>
+    <time data-readout datetime="PT30S">0:30</time>
+    <progress data-progress max="30" value="0" aria-label="Elapsed timeout"></progress>
+   </div>
+   <div class="timeout-actions"><button type="button" data-toggle>Start</button><button type="reset">Reset clock</button></div>
+   <label class="timeout-sound"><input type="checkbox" data-chime> Play a completion chime</label>
+   <p data-sound-status role="status"></p>
+   <p data-status role="status">Clock ready.</p>
+  </section>
+ </div>
+</form>
+</rally-timeout-clock>
+</main></body></html>
