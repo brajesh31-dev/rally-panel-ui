@@ -1,0 +1,10 @@
+# Rally Panel UI
+
+> Original sports-manga web controls, standalone web code and individual WebP art.
+
+- [Catalog](index.html): real interactive demos and source links.
+- [Design](docs/design.md): original visual direction, motion and art requirements.
+- [Architecture](docs/architecture.md): state, native controls, data contracts and release gates.
+- [Accessibility](docs/accessibility.md): verified behaviors and limits.
+- [Packages](docs/npm.md): local install instructions and planned names, not publication proof.
+- [Tests](docs/testing.md): browser and archive verification.
