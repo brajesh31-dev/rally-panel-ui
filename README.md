@@ -1,6 +1,6 @@
 # Rally Panel UI
 
-**Version 0.1.0 — first ten controls.** An original sports-manga component collection, built around useful interaction rather than decorative repetition.
+**Version 0.1.0 — first fifteen controls.** An original sports-manga component collection, built around useful interaction rather than decorative repetition.
 
 ## Design direction
 
@@ -13,7 +13,7 @@ Ink-black court lines, cool white, electric cobalt and a restrained coral-orange
 3. Verify keyboard, touch, responsive layout and reduced motion.
 4. Document the motion and component APIs; deploy the gallery through GitHub Actions.
 
-**Status:** Ten controls have original artwork and local browser verification. The gallery is prepared for GitHub Actions deployment; verify the hosted workflow and live gallery before declaring release. No npm registry publication is implied.
+**Status:** Fifteen controls have original artwork and local browser verification. The gallery is prepared for GitHub Actions deployment; verify the hosted workflow and live gallery before declaring release. No npm registry publication is implied.
 
 MIT covers the original source code. Dedicated generated asset provenance is documented in each component NOTICE.
 
@@ -33,6 +33,12 @@ MIT covers the original source code. Dedicated generated asset provenance is doc
 | Fixture Filter | Find real sample fixtures by sport and team; change actual sorting and reset. | [Demo](./fixture-filter/index.html) | `npm i @brajesh31-dev/rally-fixture-filter` |
 | Sideline Notice | Prioritize, dismiss and restore local notices in the correct order. | [Demo](./sideline-notice/index.html) | `npm i @brajesh31-dev/rally-sideline-notice` |
 | Practice Slot | Choose open practice times with capacity and unavailable states. | [Demo](./practice-slot/index.html) | `npm i @brajesh31-dev/rally-practice-slot` |
+
+| Budget Bench | Allocate a finite match-day budget with exact conservation, undo and reset. | [Demo](./budget-bench/index.html) | `npm i @brajesh31-dev/rally-budget-bench` |
+| Replay Compare | Compare two illustrative shot states with reversible split and side swap. | [Demo](./replay-compare/index.html) | `npm i @brajesh31-dev/rally-replay-compare` |
+| Match Calendar | Select a date with known blackout dates, month boundaries and real keyboard navigation. | [Demo](./match-calendar/index.html) | `npm i @brajesh31-dev/rally-match-calendar` |
+| Final Whistle | Review a local saved lineup removal in an accessible confirmation dialog with undo. | [Demo](./final-whistle/index.html) | `npm i @brajesh31-dev/rally-final-whistle` |
+| Playbook Tabs | Navigate distinct scouting panels with responsive accessible tabs and reversible motion. | [Demo](./playbook-tabs/index.html) | `npm i @brajesh31-dev/rally-playbook-tabs` |
 
 ## Local installation
 
